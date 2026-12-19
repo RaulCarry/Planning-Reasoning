@@ -1,0 +1,189 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/fdenv/bin/python3 -m fast_downward.translate /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p02.pddl --sas-file /tmp/krlogs/p02_gbfs-ff.sas
+Parsing...
+Parsing: [0.000s CPU, 0.101s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.010s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.005s wall-clock]
+332 relevant atoms
+428 auxiliary atoms
+760 final queue length
+1015 total queue pushes
+Completing instantiation... [0.000s CPU, 0.002s wall-clock]
+Instantiating: [0.010s CPU, 0.009s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.010s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+10 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.010s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.000s CPU, 0.003s wall-clock]
+84 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+10 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.001s wall-clock]
+Reordering and filtering variables...
+21 of 21 variables necessary.
+13 of 31 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 21
+Translator derived variables: 0
+Translator facts: 91
+Translator goal facts: 3
+Translator mutex groups: 13
+Translator total mutex groups size: 65
+Translator operators: 186
+Translator axioms: 0
+Translator task size: 1386
+Translator peak memory: 51172 KB
+Writing output... [0.000s CPU, 0.001s wall-clock]
+Done! [0.020s CPU, 0.118s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: /tmp/krlogs/p02_gbfs-ff.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/fdenv/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --evaluator 'h=ff()' --search 'lazy_greedy([h],preferred=[h])' --internal-plan-file /tmp/krlogs/p02_gbfs-ff.plan < /tmp/krlogs/p02_gbfs-ff.sas
+[t=0.000000s, 10880 KB] Search code revision: 7ea275526
+[t=0.000000s, 10880 KB] reading input...
+[t=0.000000s, 10880 KB] done reading input!
+[t=0.001323s, 11268 KB] Simplifying 423 unary operators... done! [423 unary operators]
+[t=0.001323s, 11268 KB] time to simplify: 0.000000s
+[t=0.001323s, 11268 KB] Initializing additive heuristic...
+[t=0.001323s, 11268 KB] Initializing FF heuristic...
+[t=0.001323s, 11268 KB] Building successor generator... done!
+[t=0.001323s, 11268 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.001323s, 11268 KB] time for successor generation creation: 0.000000s
+[t=0.001323s, 11268 KB] Variables: 21
+[t=0.001323s, 11268 KB] FactPairs: 91
+[t=0.001323s, 11268 KB] Bytes per state: 8
+[t=0.001323s, 11268 KB] Conducting lazy best first search, (real) bound = 2147483647
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 23
+[t=0.001323s, 11268 KB] g=0, 1 evaluated, 0 expanded
+[t=0.001323s, 11268 KB] Initial heuristic value for ff: 23
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 19
+[t=0.001323s, 11268 KB] g=1, 2 evaluated, 1 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 17
+[t=0.001323s, 11268 KB] g=2, 4 evaluated, 3 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 16
+[t=0.001323s, 11268 KB] g=8, 32 evaluated, 31 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 15
+[t=0.001323s, 11268 KB] g=9, 33 evaluated, 32 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 14
+[t=0.001323s, 11268 KB] g=11, 37 evaluated, 36 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 13
+[t=0.001323s, 11268 KB] g=15, 54 evaluated, 53 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 12
+[t=0.001323s, 11268 KB] g=17, 59 evaluated, 58 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 11
+[t=0.001323s, 11268 KB] g=19, 69 evaluated, 68 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 10
+[t=0.001323s, 11268 KB] g=20, 71 evaluated, 70 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 9
+[t=0.001323s, 11268 KB] g=21, 72 evaluated, 71 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 8
+[t=0.001323s, 11268 KB] g=22, 73 evaluated, 72 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 7
+[t=0.001323s, 11268 KB] g=27, 86 evaluated, 85 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 6
+[t=0.001323s, 11268 KB] g=28, 88 evaluated, 87 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 5
+[t=0.001323s, 11268 KB] g=29, 90 evaluated, 89 expanded
+[t=0.001323s, 11268 KB] New best heuristic value for ff: 4
+[t=0.001323s, 11268 KB] g=33, 99 evaluated, 98 expanded
+[t=0.001323s, 11400 KB] New best heuristic value for ff: 3
+[t=0.001323s, 11400 KB] g=34, 100 evaluated, 99 expanded
+[t=0.001323s, 11400 KB] New best heuristic value for ff: 2
+[t=0.001323s, 11400 KB] g=36, 102 evaluated, 101 expanded
+[t=0.001323s, 11400 KB] New best heuristic value for ff: 1
+[t=0.001323s, 11400 KB] g=37, 103 evaluated, 102 expanded
+[t=0.001323s, 11400 KB] Solution found!
+[t=0.001323s, 11400 KB] Actual search time: 0.000000s
+move simone pantry prep-counter (1)
+move akshata stove pass (1)
+take-plate akshata plate3 pass (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone risotto pantry (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+move christian stove prep-counter (1)
+start-cooking simone risotto burner1 stove (1)
+move christian prep-counter pantry (1)
+fetch-ingredients christian pasta pantry (1)
+move christian pantry prep-counter (1)
+move christian prep-counter stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner2 stove (1)
+move akshata pass stove (1)
+plate-dish akshata risotto plate3 burner1 stove (1)
+start-cooking christian pasta burner1 stove (1)
+move christian stove pass (1)
+take-plate christian plate2 pass (1)
+move akshata stove pass (1)
+serve akshata risotto plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+take-plate akshata plate1 pass (1)
+serve christian pasta plate2 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate1 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate1 pass (1)
+[t=0.001323s, 11400 KB] Plan length: 38 step(s).
+[t=0.001323s, 11400 KB] Plan cost: 38
+[t=0.001323s, 11400 KB] Expanded 103 state(s).
+[t=0.001323s, 11400 KB] Reopened 0 state(s).
+[t=0.001323s, 11400 KB] Evaluated 104 state(s).
+[t=0.001323s, 11400 KB] Evaluations: 104
+[t=0.001323s, 11400 KB] Generated 862 state(s).
+[t=0.001323s, 11400 KB] Dead ends: 0 state(s).
+[t=0.001323s, 11400 KB] Number of registered states: 104
+[t=0.001323s, 11400 KB] Int hash set load factor: 104/128 = 0.812500
+[t=0.001323s, 11400 KB] Int hash set resizes: 7
+[t=0.001323s, 11400 KB] Search time: 0.000000s
+[t=0.001323s, 11400 KB] Total time: 0.001323s
+Solution found.
+Peak memory: 11400 KB
+search exit code: 0
+
+INFO     Planner time: 0.09s

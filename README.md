@@ -52,25 +52,29 @@ All PDDL files are in [`kitchen-rush/`](kitchen-rush/).
 Actions: `move`, `fetch-ingredients`, `prep`, `start-cooking`, `take-plate`,
 `plate-dish`, `serve`, `wash-plate`.
 
-## Planner results (Fast Downward, 80 s limit, 3 GB)
+## Planner results (Fast Downward, 300 s limit, 3 GB)
 
-Plan length / expanded states / search time.
+Full table, observations and how to reproduce: [`kitchen-rush/results.md`](kitchen-rush/results.md).
+Scripts and logs: [`kitchen-rush/experiments/`](kitchen-rush/experiments/).
 
-| Problem | A* + LM-cut (optimal) | A* + blind (optimal) | Lazy GBFS + h^FF (pref. ops) | Eager GBFS + h^add |
+Plan length (expanded states, search time).
+
+| Problem | A* + blind (optimal) | A* + h_max (optimal) | Lazy GBFS + h^FF (pref. ops) | Eager GBFS + h^add (pref. ops) |
 |---|---|---|---|---|
-| p01 | 21 / 1,063 / 0.01 s | 21 / 2,318 / 0.00 s | 22 / 38 | 22 / 42 |
-| p02 | 33 / 1,738,673 / 60 s | 33 / 4,346,149 / 9.7 s | 38 / 103 | 34 / 57 |
-| p03 | timeout | 47 / 30,139,853 / 73 s | 53 / 203 | 50 / 451 |
-| p04 | timeout | timeout | 105 / 718 / 0.02 s | 101 / 1,215 / 0.07 s |
+| p01 | 21 (2,318, 0.00 s) | 21 (1,615, 0.00 s) | 22 (38) | 22 (42) |
+| p02 | 33 (4,346,149, 8.4 s) | 33 (3,128,036, 16 s) | 38 (103) | 34 (56) |
+| p03 | 47 (30,139,853, 67 s) | 47 (28,666,970, 147 s) | 53 (203) | 50 (774) |
+| p04 | out of memory | timeout | 105 (718, 0.01 s) | 99 (2,455, 0.20 s) |
 
 Observations for the slides:
 - Satisficing search with h^FF / h^add solves everything in under a second, with
-  plans 5–15% longer than optimal where the optimum is known.
+  plans 3–15% longer than optimal where the optimum is known.
 - Optimal search blows up quickly. The main cause is **chef symmetry**: the three
   chefs are interchangeable, so the same schedule appears with chefs permuted,
   and independent moves can be interleaved in many orders.
-- LM-cut expands 2.5× fewer states than blind but costs much more per state, so
-  blind is faster in wall-clock time here.
+- h_max expands only 5–30% fewer states than blind but costs more per state, so
+  blind is faster in wall-clock time. h_max takes only the most expensive single
+  subgoal, and here many dishes are independent with similar costs.
 - The domain is pure STRIPS, so no ADL → STRIPS downgrade was needed to use the
   heuristics.
 
@@ -98,6 +102,6 @@ textual description above and compare it to ours.
 ## Running
 
 ```
-fast-downward.py kitchen-rush/domain.pddl kitchen-rush/p02.pddl --search "astar(lmcut())"
+fast-downward.py kitchen-rush/domain.pddl kitchen-rush/p02.pddl --search "astar(hmax())"
 fast-downward.py kitchen-rush/domain.pddl kitchen-rush/p04.pddl --search "lazy_greedy([ff()], preferred=[ff()])"
 ```

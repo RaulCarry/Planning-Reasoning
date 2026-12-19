@@ -1,0 +1,191 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/fdenv/bin/python3 -m fast_downward.translate ../domain.pddl ../p02.pddl --sas-file /tmp/krlogs/p02_astar-hmax.sas
+Parsing...
+Parsing: [0.000s CPU, 0.157s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.002s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.010s CPU, 0.005s wall-clock]
+332 relevant atoms
+428 auxiliary atoms
+760 final queue length
+1015 total queue pushes
+Completing instantiation... [0.010s CPU, 0.002s wall-clock]
+Instantiating: [0.020s CPU, 0.009s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+10 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.000s CPU, 0.003s wall-clock]
+84 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+10 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.001s wall-clock]
+Reordering and filtering variables...
+21 of 21 variables necessary.
+13 of 31 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 21
+Translator derived variables: 0
+Translator facts: 91
+Translator goal facts: 3
+Translator mutex groups: 13
+Translator total mutex groups size: 65
+Translator operators: 186
+Translator axioms: 0
+Translator task size: 1386
+Translator peak memory: 51200 KB
+Writing output... [0.010s CPU, 0.001s wall-clock]
+Done! [0.030s CPU, 0.175s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: /tmp/krlogs/p02_astar-hmax.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/fdenv/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --search 'astar(hmax())' --internal-plan-file /tmp/krlogs/p02_astar-hmax.plan < /tmp/krlogs/p02_astar-hmax.sas
+[t=0.000321s, 10880 KB] Search code revision: 7ea275526
+[t=0.000321s, 10880 KB] reading input...
+[t=0.000321s, 10880 KB] done reading input!
+[t=0.002638s, 11268 KB] Simplifying 423 unary operators... done! [423 unary operators]
+[t=0.002638s, 11268 KB] time to simplify: 0.000000s
+[t=0.002638s, 11268 KB] Initializing HSP max heuristic...
+[t=0.002638s, 11268 KB] Building successor generator... done!
+[t=0.002638s, 11268 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.002638s, 11268 KB] time for successor generation creation: 0.000000s
+[t=0.003080s, 11268 KB] Variables: 21
+[t=0.003080s, 11268 KB] FactPairs: 91
+[t=0.003080s, 11268 KB] Bytes per state: 8
+[t=0.003080s, 11268 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.003080s, 11268 KB] New best heuristic value for hmax: 5
+[t=0.003080s, 11268 KB] g=0, 1 evaluated, 0 expanded
+[t=0.003080s, 11268 KB] f = 5, 1 evaluated, 0 expanded
+[t=0.003080s, 11268 KB] Initial heuristic value for hmax: 5
+[t=0.003080s, 11268 KB] pruning method: none
+[t=0.003080s, 11268 KB] f = 6, 12 evaluated, 1 expanded
+[t=0.003080s, 11268 KB] f = 7, 62 evaluated, 8 expanded
+[t=0.003080s, 11268 KB] f = 8, 201 evaluated, 31 expanded
+[t=0.004302s, 11268 KB] f = 9, 518 evaluated, 97 expanded
+[t=0.004302s, 11400 KB] f = 10, 1203 evaluated, 282 expanded
+[t=0.012310s, 11400 KB] f = 11, 2563 evaluated, 693 expanded
+[t=0.020273s, 11560 KB] f = 12, 5091 evaluated, 1612 expanded
+[t=0.036273s, 11692 KB] f = 13, 9490 evaluated, 3330 expanded
+[t=0.064273s, 12088 KB] f = 14, 16734 evaluated, 6599 expanded
+[t=0.111846s, 12352 KB] f = 15, 27931 evaluated, 12163 expanded
+[t=0.179846s, 13140 KB] f = 16, 45148 evaluated, 21345 expanded
+[t=0.187846s, 13140 KB] New best heuristic value for hmax: 4
+[t=0.187846s, 13140 KB] g=12, 46948 evaluated, 21892 expanded
+[t=0.279846s, 14568 KB] f = 17, 70811 evaluated, 35994 expanded
+[t=0.427741s, 15524 KB] f = 18, 108222 evaluated, 58481 expanded
+[t=0.645896s, 18148 KB] f = 19, 160893 evaluated, 91451 expanded
+[t=0.649890s, 18148 KB] New best heuristic value for hmax: 3
+[t=0.649890s, 18148 KB] g=16, 161997 evaluated, 91668 expanded
+[t=0.949072s, 24124 KB] f = 20, 232019 evaluated, 138795 expanded
+[t=1.324187s, 24888 KB] f = 21, 323307 evaluated, 202916 expanded
+[t=1.791675s, 28116 KB] f = 22, 437806 evaluated, 285765 expanded
+[t=2.418554s, 36444 KB] f = 23, 577505 evaluated, 392774 expanded
+[t=3.118226s, 40936 KB] f = 24, 742233 evaluated, 523431 expanded
+[t=3.977579s, 60008 KB] f = 25, 935131 evaluated, 679570 expanded
+[t=4.941150s, 60988 KB] f = 26, 1162507 evaluated, 865603 expanded
+[t=4.945148s, 60988 KB] New best heuristic value for hmax: 2
+[t=4.945148s, 60988 KB] g=24, 1163308 evaluated, 865748 expanded
+[t=6.056754s, 68664 KB] f = 27, 1432971 evaluated, 1086609 expanded
+[t=7.428023s, 109656 KB] f = 28, 1747622 evaluated, 1343099 expanded
+[t=8.973639s, 109656 KB] f = 29, 2100839 evaluated, 1640350 expanded
+[t=10.635637s, 114756 KB] f = 30, 2484510 evaluated, 1972086 expanded
+[t=12.378192s, 126236 KB] f = 31, 2891112 evaluated, 2336399 expanded
+[t=14.107573s, 137444 KB] f = 32, 3296047 evaluated, 2717310 expanded
+[t=15.925802s, 208524 KB] f = 33, 3689278 evaluated, 3112047 expanded
+[t=15.925802s, 208524 KB] New best heuristic value for hmax: 1
+[t=15.925802s, 208524 KB] g=32, 3689462 evaluated, 3112084 expanded
+[t=16.105695s, 208524 KB] New best heuristic value for hmax: 0
+[t=16.105695s, 208524 KB] g=33, 3751488 evaluated, 3128035 expanded
+[t=16.105695s, 208524 KB] Solution found!
+[t=16.105695s, 208524 KB] Actual search time: 16.102615s
+move akshata stove prep-counter (1)
+move akshata prep-counter pantry (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+fetch-ingredients akshata soup pantry (1)
+move akshata pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+prep akshata soup prep-counter (1)
+move akshata prep-counter stove (1)
+take-plate christian plate2 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+start-cooking simone risotto burner1 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian risotto plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate3 pass (1)
+take-plate christian plate1 pass (1)
+move christian pass stove (1)
+start-cooking akshata soup burner1 stove (1)
+plate-dish christian soup plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate1 pass (1)
+[t=16.105695s, 208524 KB] Plan length: 33 step(s).
+[t=16.105695s, 208524 KB] Plan cost: 33
+[t=16.105695s, 208524 KB] Expanded 3128036 state(s).
+[t=16.105695s, 208524 KB] Reopened 0 state(s).
+[t=16.105695s, 208524 KB] Evaluated 3751490 state(s).
+[t=16.105695s, 208524 KB] Evaluations: 3751490
+[t=16.105695s, 208524 KB] Generated 22146268 state(s).
+[t=16.105695s, 208524 KB] Dead ends: 6222 state(s).
+[t=16.105695s, 208524 KB] Expanded until last jump: 3112047 state(s).
+[t=16.105695s, 208524 KB] Reopened until last jump: 0 state(s).
+[t=16.105695s, 208524 KB] Evaluated until last jump: 3689278 state(s).
+[t=16.105695s, 208524 KB] Generated until last jump: 21999567 state(s).
+[t=16.105695s, 208524 KB] Number of registered states: 3751490
+[t=16.105695s, 208524 KB] Int hash set load factor: 3751490/8388608 = 0.447212
+[t=16.105695s, 208524 KB] Int hash set resizes: 23
+[t=16.105695s, 208524 KB] Search time: 16.102615s
+[t=16.105695s, 208524 KB] Total time: 16.105695s
+Solution found.
+Peak memory: 208524 KB
+search exit code: 0
+
+INFO     Planner time: 16.22s

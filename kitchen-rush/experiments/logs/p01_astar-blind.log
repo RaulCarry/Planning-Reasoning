@@ -1,0 +1,161 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/fdenv/bin/python3 -m fast_downward.translate /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p01.pddl --sas-file /tmp/krlogs/p01_astar-blind.sas
+Parsing...
+Parsing: [0.010s CPU, 0.274s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.000s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.001s wall-clock]
+121 relevant atoms
+181 auxiliary atoms
+302 final queue length
+341 total queue pushes
+Completing instantiation... [0.000s CPU, 0.001s wall-clock]
+Instantiating: [0.000s CPU, 0.003s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.003s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+6 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.004s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.000s CPU, 0.001s wall-clock]
+16 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+7 propositions removed
+Detecting unreachable propositions: [0.010s CPU, 0.001s wall-clock]
+Reordering and filtering variables...
+12 of 12 variables necessary.
+7 of 18 mutex groups necessary.
+42 of 42 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.000s wall-clock]
+Translator variables: 12
+Translator derived variables: 0
+Translator facts: 42
+Translator goal facts: 2
+Translator mutex groups: 7
+Translator total mutex groups size: 25
+Translator operators: 42
+Translator axioms: 0
+Translator task size: 321
+Translator peak memory: 52172 KB
+Writing output... [0.000s CPU, 0.000s wall-clock]
+Done! [0.020s CPU, 0.284s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: /tmp/krlogs/p01_astar-blind.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/fdenv/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --search 'astar(blind())' --internal-plan-file /tmp/krlogs/p01_astar-blind.plan < /tmp/krlogs/p01_astar-blind.sas
+[t=0.000000s, 10880 KB] Search code revision: 7ea275526
+[t=0.000000s, 10880 KB] reading input...
+[t=0.000000s, 10880 KB] done reading input!
+[t=0.000000s, 11136 KB] Initializing blind search heuristic...
+[t=0.000000s, 11136 KB] Building successor generator... done!
+[t=0.000000s, 11136 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.000000s, 11136 KB] time for successor generation creation: 0.000000s
+[t=0.000000s, 11136 KB] Variables: 12
+[t=0.000000s, 11136 KB] FactPairs: 42
+[t=0.000000s, 11136 KB] Bytes per state: 4
+[t=0.000000s, 11136 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.000000s, 11136 KB] New best heuristic value for blind: 1
+[t=0.000000s, 11136 KB] g=0, 1 evaluated, 0 expanded
+[t=0.000000s, 11136 KB] f = 1, 1 evaluated, 0 expanded
+[t=0.000000s, 11136 KB] Initial heuristic value for blind: 1
+[t=0.000000s, 11136 KB] pruning method: none
+[t=0.000000s, 11136 KB] f = 2, 7 evaluated, 1 expanded
+[t=0.000000s, 11136 KB] f = 3, 22 evaluated, 7 expanded
+[t=0.000000s, 11136 KB] f = 4, 47 evaluated, 22 expanded
+[t=0.000000s, 11136 KB] f = 5, 88 evaluated, 47 expanded
+[t=0.000000s, 11136 KB] f = 6, 146 evaluated, 88 expanded
+[t=0.000000s, 11136 KB] f = 7, 217 evaluated, 146 expanded
+[t=0.000000s, 11136 KB] f = 8, 306 evaluated, 217 expanded
+[t=0.000000s, 11136 KB] f = 9, 416 evaluated, 306 expanded
+[t=0.000000s, 11272 KB] f = 10, 550 evaluated, 416 expanded
+[t=0.000000s, 11272 KB] f = 11, 718 evaluated, 550 expanded
+[t=0.000000s, 11272 KB] f = 12, 912 evaluated, 718 expanded
+[t=0.003092s, 11272 KB] f = 13, 1110 evaluated, 912 expanded
+[t=0.003092s, 11272 KB] f = 14, 1304 evaluated, 1110 expanded
+[t=0.003092s, 11272 KB] f = 15, 1480 evaluated, 1304 expanded
+[t=0.003092s, 11272 KB] f = 16, 1638 evaluated, 1480 expanded
+[t=0.003092s, 11272 KB] f = 17, 1800 evaluated, 1638 expanded
+[t=0.003092s, 11272 KB] f = 18, 1964 evaluated, 1800 expanded
+[t=0.003092s, 11272 KB] f = 19, 2120 evaluated, 1964 expanded
+[t=0.003092s, 11272 KB] f = 20, 2266 evaluated, 2120 expanded
+[t=0.003092s, 11272 KB] f = 21, 2404 evaluated, 2266 expanded
+[t=0.003092s, 11272 KB] New best heuristic value for blind: 0
+[t=0.003092s, 11272 KB] g=21, 2448 evaluated, 2317 expanded
+[t=0.003092s, 11272 KB] Solution found!
+[t=0.003092s, 11272 KB] Actual search time: 0.003092s
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+take-plate christian plate1 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate1 burner1 stove (1)
+start-cooking simone soup burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate1 pass (1)
+take-plate christian plate2 pass (1)
+move christian pass stove (1)
+plate-dish christian soup plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate2 pass (1)
+[t=0.003092s, 11272 KB] Plan length: 21 step(s).
+[t=0.003092s, 11272 KB] Plan cost: 21
+[t=0.003092s, 11272 KB] Expanded 2318 state(s).
+[t=0.003092s, 11272 KB] Reopened 0 state(s).
+[t=0.003092s, 11272 KB] Evaluated 2448 state(s).
+[t=0.003092s, 11272 KB] Evaluations: 2448
+[t=0.003092s, 11272 KB] Generated 8175 state(s).
+[t=0.003092s, 11272 KB] Dead ends: 0 state(s).
+[t=0.003092s, 11272 KB] Expanded until last jump: 2266 state(s).
+[t=0.003092s, 11272 KB] Reopened until last jump: 0 state(s).
+[t=0.003092s, 11272 KB] Evaluated until last jump: 2404 state(s).
+[t=0.003092s, 11272 KB] Generated until last jump: 8002 state(s).
+[t=0.003092s, 11272 KB] Number of registered states: 2448
+[t=0.003092s, 11272 KB] Int hash set load factor: 2448/4096 = 0.597656
+[t=0.003092s, 11272 KB] Int hash set resizes: 12
+[t=0.003092s, 11272 KB] Search time: 0.003092s
+[t=0.003092s, 11272 KB] Total time: 0.003092s
+Solution found.
+Peak memory: 11272 KB
+search exit code: 0
+
+INFO     Planner time: 0.13s
