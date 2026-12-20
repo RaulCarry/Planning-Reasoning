@@ -1,0 +1,48 @@
+{
+ "problem": "p02",
+ "config": "symk-topq",
+ "description": "SymK top-quality, q=1.0 (count all optimal loopless plans)",
+ "time_limit_s": 300,
+ "wall_time_s": 300.86,
+ "reported_plan_count": 0,
+ "plans": [
+  {
+   "cost": 33,
+   "actions": [
+    "take-plate christian plate3 pass",
+    "fetch-ingredients simone soup pantry",
+    "move simone pantry prep-counter",
+    "prep simone soup prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone soup burner1 stove",
+    "move christian pass stove",
+    "plate-dish christian soup plate3 burner1 stove",
+    "move christian stove pass",
+    "serve christian soup plate3 pass",
+    "take-plate christian plate2 pass",
+    "move akshata stove prep-counter",
+    "move akshata prep-counter pantry",
+    "fetch-ingredients akshata risotto pantry",
+    "move akshata pantry prep-counter",
+    "prep akshata risotto prep-counter",
+    "move akshata prep-counter stove",
+    "start-cooking akshata risotto burner1 stove",
+    "move christian pass stove",
+    "plate-dish christian risotto plate2 burner1 stove",
+    "move christian stove pass",
+    "serve christian risotto plate2 pass",
+    "take-plate christian plate1 pass",
+    "move simone stove prep-counter",
+    "move simone prep-counter pantry",
+    "fetch-ingredients simone pasta pantry",
+    "move simone pantry prep-counter",
+    "move christian pass stove",
+    "move simone prep-counter stove",
+    "start-cooking simone pasta burner1 stove",
+    "plate-dish christian pasta plate1 burner1 stove",
+    "move christian stove pass",
+    "serve christian pasta plate1 pass"
+   ]
+  }
+ ]
+}

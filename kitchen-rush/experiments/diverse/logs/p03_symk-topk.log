@@ -1,0 +1,297 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /root/dpenv/bin/python3 -m fast_downward.translate /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p03.pddl --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.026s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.010s CPU, 0.005s wall-clock]
+396 relevant atoms
+472 auxiliary atoms
+868 final queue length
+1202 total queue pushes
+Completing instantiation... [0.000s CPU, 0.002s wall-clock]
+Instantiating: [0.010s CPU, 0.009s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+10 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.010s CPU, 0.003s wall-clock]
+108 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+12 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.002s wall-clock]
+Reordering and filtering variables...
+23 of 23 variables necessary.
+13 of 36 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 23
+Translator derived variables: 0
+Translator facts: 104
+Translator goal facts: 4
+Translator mutex groups: 13
+Translator total mutex groups size: 74
+Translator operators: 234
+Translator axioms: 0
+Translator task size: 1756
+Translator peak memory: 52244 KB
+Writing output... [0.000s CPU, 0.001s wall-clock]
+Done! [0.020s CPU, 0.046s wall-clock]
+translate exit code: 0
+
+INFO     Running preprocessor (release).
+INFO     preprocess stdin: output.sas
+INFO     preprocess time limit: None
+INFO     preprocess memory limit: None
+INFO     preprocess command line string: /root/dpenv/lib/python3.13/site-packages/up_symk/symk/builds/release/bin/preprocess --sas-file output.sas < output.sas
+Building causal graph...
+The causal graph is not acyclic.
+23 variables of 23 necessary
+13 of 13 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Initializing mutex computation...
+Mutex computation initialized with 104 fluents.
+iteration for mutex detection and operator pruning
+Initialize m_index fw
+Initialized mvalues forward: reached=529, notReached=9335, spurious=952
+Initialize m_ops fw
+Computing mutexes...
+Mutex computation finished with reached=9768, notReached=96, spurious=952
+0 operators are spurious because were not triggered
+H^2 mutexes added fw: 96, unreachable: 0
+0 of 234 operators detected as spurious
+iteration for mutex detection and operator pruning
+Initialize m_index bw
+Init values regression
+Initialized mvalues backward: reached=3483, notReached=6285, spurious=1048
+Initialize m_ops bw
+Computing mutexes...
+Mutex computation finished with reached=9768, notReached=0, spurious=1048
+0 operators are spurious because were not triggered
+H^2 mutexes added bw: 0, unreachable: 0
+0 of 234 operators detected as spurious
+Total mutex and disambiguation time: 0.004145 iterations: 2
+Total mutexes found forward: 96
+Total mutexes found backward: 0
+61 of 61 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Change id of initial state
+Remove unreachable facts from variables: 23
+61 of 61 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Updating causal graph and pruning unnecessary facts
+23 variables of 23 of 23 necessary
+The causal graph is not acyclic.
+23 variables of 23 necessary
+61 of 61 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Preprocessor variables: 23
+Preprocessor facts: 104
+Preprocessor derived variables: 0
+Preprocessor operators: 234
+Preprocessor mutex groups: 61
+Preprocessor task size: 1852
+Writing output...
+done
+preprocess exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: output.sas
+INFO     search time limit: 300s
+INFO     search memory limit: None
+INFO     search command line string: /root/dpenv/lib/python3.13/site-packages/up_symk/symk/builds/release/bin/downward --search 'symk_bd(simple=true,plan_selection=top_k(num_plans=10))' --internal-plan-file plan < output.sas
+[t=0.000000s, 17164 KB] Search code revision: ce3fe9fcc
+[t=0.000351s, 17164 KB] reading input...
+[t=0.000351s, 17164 KB] done reading input!
+[t=0.000351s, 17696 KB] Search Algorithm: Topk Symbolic Bidirectional Uniform Cost Search
+[t=0.000351s, 17696 KB] Building successor generator... done!
+[t=0.000351s, 17696 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.000351s, 17696 KB] time for successor generation creation: 0.000000s
+[t=0.000351s, 17696 KB] Variables: 23
+[t=0.000351s, 17696 KB] FactPairs: 104
+[t=0.000351s, 17696 KB] Bytes per state: 8
+
+[t=0.000351s, 17696 KB] CUDD Init: nodes=16000000 cache=16000000 max_memory=0
+[t=0.000351s, 17696 KB] Variable Ordering: Gamer Ordering
+[t=0.000351s, 17696 KB] Dynamic reordering: False
+
+[t=0.000351s, 17696 KB] TR(time=60000, nodes=100000, ce_type=variable + effect based conjunctive with early quantification)
+[t=0.000351s, 17696 KB] Mutex(time=60000, nodes=100000, type=edeletion)
+[t=0.000351s, 17696 KB] Aux(time=2000, nodes=1000000)
+[t=0.000351s, 17696 KB] Max alloted time (for bd): 60.000000s nodes: 10000000
+[t=0.000351s, 17696 KB] Mult alloted time (for bd): 2.000000 nodes: 2.000000
+
+[t=0.000351s, 17696 KB] Building causal graph... done!
+[t=0.000351s, 17696 KB] Optimizing variable ordering...done! [t=0.091283s]
+[t=0.093962s, 17696 KB] Sym variable order: [9, 7, 6, 19, 15, 13, 12, 21, 10, 2, 11, 1, 16, 0, 18, 17, 20, 22, 14, 5, 4, 3, 8]
+[t=0.094034s, 17696 KB] Initializing Symbolic Variables
+[t=0.094050s, 17696 KB] Num variables: 23 => 48
+[t=0.094081s, 17696 KB] Initialize Symbolic Manager(96, 166666, 16000000, 0)
+[t=0.241356s, 485172 KB] Generating binary variables
+[t=0.241481s, 485172 KB] Symbolic Variables... Done.
+
+[t=0.241823s, 485172 KB] Plan Selector: Top-K
+[t=0.241837s, 485172 KB] Plan files: sas_plan
+
+[t=0.241844s, 485172 KB] Plan Reconstruction: Simple (without loops)
+[t=0.241850s, 485172 KB] Maximal plan cost: 2147483647
+
+[t=0.290535s, 488368 KB] Creating 234 transition relations...Done!
+[t=0.294982s, 488940 KB] Number of auxillary variables: 0
+[t=0.295033s, 488940 KB] Individual transition relations: 234
+[t=0.295041s, 488940 KB] Individual disjunctive transition relations: 234
+[t=0.295047s, 488940 KB] Individual conjunctive transition relations: 0
+[t=0.295054s, 488940 KB] Merging transition relations...
+[t=0.295059s, 488940 KB] Conjunctive merging...
+[t=0.295065s, 489120 KB] Disjunctive merging...
+[t=0.347536s, 499568 KB] Merged transition relations: 1
+[t=0.349461s, 499568 KB] Merged disjunctive transition relations: 1
+[t=0.349471s, 499568 KB] Merged conjunctive transition relations: 0
+[t=0.349478s, 499716 KB] BOUND: 1 < 2147483647 [0/10 plans], reconstruction time: 0.000000s
+[t=0.349749s, 499872 KB] BOUND: 2 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.354867s, 500032 KB] BOUND: 3 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=0.355372s, 500192 KB] BOUND: 4 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.356181s, 500192 KB] BOUND: 5 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.357876s, 500320 KB] BOUND: 6 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.361197s, 500480 KB] BOUND: 7 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.366632s, 500800 KB] BOUND: 8 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.388773s, 501600 KB] BOUND: 9 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=0.398449s, 502080 KB] BOUND: 10 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.413692s, 502876 KB] BOUND: 11 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.436541s, 503836 KB] BOUND: 12 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.483961s, 505596 KB] BOUND: 13 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=0.518867s, 507228 KB] BOUND: 14 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.570293s, 509148 KB] BOUND: 15 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.755182s, 512984 KB] BOUND: 16 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=0.835206s, 515864 KB] BOUND: 17 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=0.940270s, 519064 KB] BOUND: 18 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=1.074389s, 523192 KB] BOUND: 19 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=1.240591s, 527988 KB] BOUND: 20 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=1.441737s, 533296 KB] BOUND: 21 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=1.729911s, 539692 KB] BOUND: 22 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=1.988870s, 547368 KB] BOUND: 23 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=2.291021s, 554732 KB] BOUND: 24 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=2.816190s, 566688 KB] BOUND: 25 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=3.193434s, 577084 KB] BOUND: 26 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=3.604636s, 586072 KB] BOUND: 27 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=4.066267s, 596116 KB] BOUND: 28 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=4.562952s, 607248 KB] BOUND: 29 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=5.070407s, 619240 KB] BOUND: 30 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=5.655677s, 632840 KB] BOUND: 31 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=6.520008s, 651004 KB] BOUND: 32 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=7.455513s, 668148 KB] BOUND: 33 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=8.796743s, 691784 KB] BOUND: 34 < 2147483647 [0/10 plans], dir: BW, reconstruction time: 0.000000s
+[t=10.045959s, 710528 KB] BOUND: 35 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=11.188147s, 724952 KB] BOUND: 36 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=12.407507s, 739956 KB] BOUND: 37 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=13.683434s, 755500 KB] BOUND: 38 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=14.934270s, 771240 KB] BOUND: 39 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=16.060903s, 786816 KB] BOUND: 40 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=17.212883s, 801944 KB] BOUND: 41 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=18.300593s, 816628 KB] BOUND: 42 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=19.389099s, 830508 KB] BOUND: 43 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=20.621926s, 843432 KB] BOUND: 44 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=21.921828s, 855396 KB] BOUND: 45 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=23.136406s, 865824 KB] BOUND: 46 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=24.129971s, 875644 KB] BOUND: 47 < 2147483647 [0/10 plans], dir: FW, reconstruction time: 0.000000s
+[t=24.988742s, 883128 KB] BOUND: 48 < 2147483647 [10/10 plans], dir: FW, reconstruction time: 0.072238s
+
+[t=24.989907s, 883128 KB] Actual search time: 24.640430s
+[t=24.989919s, 883128 KB] Best plan:
+move akshata stove sink (1)
+wash-plate akshata plate4 sink (1)
+take-plate christian plate2 pass (1)
+take-plate akshata plate4 sink (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+move akshata sink stove (1)
+plate-dish akshata soup plate4 burner1 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate4 pass (1)
+take-plate akshata plate3 pass (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner1 stove (1)
+move akshata pass stove (1)
+plate-dish akshata risotto plate3 burner1 stove (1)
+move akshata stove pass (1)
+serve akshata risotto plate3 pass (1)
+take-plate akshata plate1 pass (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move christian pass stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone steak pantry (1)
+move akshata pass stove (1)
+move simone pantry prep-counter (1)
+prep simone steak prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone steak burner1 stove (1)
+plate-dish akshata steak plate1 burner1 stove (1)
+move akshata stove pass (1)
+serve akshata steak plate1 pass (1)
+[t=24.989919s, 883128 KB] Plan length: 47 step(s).
+[t=24.989919s, 883128 KB] Plan cost: 47
+[t=24.989919s, 883128 KB] Number of plans: 10
+[t=24.989919s, 883128 KB] Plan reconstruction time: 0.072238s
+[t=24.989919s, 883128 KB] Search time: 24.748096s
+[t=24.989919s, 883128 KB] Total time: 24.989919s
+Solution found.
+Peak memory: 883128 KB
+Remove intermediate file output.sas
+search exit code: 0
+
+INFO     Planner time: 25.15s
+
+--- stderr ---

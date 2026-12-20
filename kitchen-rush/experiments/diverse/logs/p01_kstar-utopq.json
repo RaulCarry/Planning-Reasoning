@@ -1,0 +1,62 @@
+{
+ "problem": "p01",
+ "config": "kstar-utopq",
+ "description": "K* unordered top-quality, q=1.0 (optimal plans up to reordering)",
+ "time_limit_s": 300,
+ "wall_time_s": 0.47,
+ "reported_plan_count": null,
+ "plans": [
+  {
+   "cost": 21,
+   "actions": [
+    "fetch-ingredients simone pasta pantry",
+    "move simone pantry prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone pasta burner1 stove",
+    "move simone stove prep-counter",
+    "move simone prep-counter pantry",
+    "take-plate christian plate1 pass",
+    "move christian pass stove",
+    "plate-dish christian pasta plate1 burner1 stove",
+    "fetch-ingredients simone soup pantry",
+    "move simone pantry prep-counter",
+    "move christian stove pass",
+    "prep simone soup prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone soup burner1 stove",
+    "serve christian pasta plate1 pass",
+    "take-plate christian plate2 pass",
+    "move christian pass stove",
+    "plate-dish christian soup plate2 burner1 stove",
+    "move christian stove pass",
+    "serve christian soup plate2 pass"
+   ]
+  },
+  {
+   "cost": 21,
+   "actions": [
+    "fetch-ingredients simone pasta pantry",
+    "move simone pantry prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone pasta burner1 stove",
+    "move simone stove prep-counter",
+    "move simone prep-counter pantry",
+    "take-plate christian plate2 pass",
+    "move christian pass stove",
+    "plate-dish christian pasta plate2 burner1 stove",
+    "fetch-ingredients simone soup pantry",
+    "move simone pantry prep-counter",
+    "move christian stove pass",
+    "prep simone soup prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone soup burner1 stove",
+    "serve christian pasta plate2 pass",
+    "take-plate christian plate1 pass",
+    "move christian pass stove",
+    "plate-dish christian soup plate1 burner1 stove",
+    "move christian stove pass",
+    "serve christian soup plate1 pass"
+   ]
+  }
+ ]
+}

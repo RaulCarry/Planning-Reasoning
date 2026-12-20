@@ -1,0 +1,9 @@
+{
+ "problem": "p03",
+ "config": "kstar-utopq",
+ "description": "K* unordered top-quality, q=1.0 (optimal plans up to reordering)",
+ "time_limit_s": 300,
+ "wall_time_s": 299.77,
+ "reported_plan_count": null,
+ "plans": []
+}

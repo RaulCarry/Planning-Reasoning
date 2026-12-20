@@ -1,0 +1,170 @@
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: 299s
+INFO     translator memory limit: None
+INFO     translator command line string: /root/dpenv/bin/python3 /root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin/translate/translate.py /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p01.pddl --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.002s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.000s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.001s wall-clock]
+121 relevant atoms
+181 auxiliary atoms
+302 final queue length
+341 total queue pushes
+Completing instantiation... [0.000s CPU, 0.000s wall-clock]
+Instantiating: [0.000s CPU, 0.003s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+3 uncovered facts
+Choosing groups: [0.010s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.010s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Computing negative axioms... [0.000s CPU, 0.000s wall-clock]
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.000s CPU, 0.001s wall-clock]
+8 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+10 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.000s wall-clock]
+Reordering and filtering variables...
+12 of 12 variables necessary.
+7 of 18 mutex groups necessary.
+42 of 42 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.000s wall-clock]
+Translator variables: 12
+Translator derived variables: 0
+Translator facts: 42
+Translator goal facts: 2
+Translator mutex groups: 7
+Translator total mutex groups size: 25
+Translator operators: 42
+Translator axioms: 0
+Translator task size: 321
+Translator peak memory: 50756 KB
+Writing output... [0.000s CPU, 0.000s wall-clock]
+Done! [0.010s CPU, 0.010s wall-clock]
+translate exit code: 0
+
+INFO     Running search (/root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin).
+INFO     search stdin: output.sas
+INFO     search time limit: 299s
+INFO     search memory limit: None
+INFO     search command line string: /root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin/downward --symmetries 'sym=structural_symmetries(time_bound=0,search_symmetries=oss,stabilize_initial_state=false,keep_operator_symmetries=true)' --search 'kstar(blind(), k=10, max_time=300, find_unordered_plans=false, dump_plan_files=false, json_file_to_dump=/tmp/tmp29s70bwu.json, symmetries=sym)' --internal-plan-file sas_plan < output.sas
+[t=0s, 10980 KB] reading input...
+[t=0.00221204s, 11112 KB] done reading input!
+[t=0.00248051s, 11376 KB] Initializing blind search heuristic...
+[t=0.00248051s, 11376 KB] Building successor generator...done!
+[t=0.00248051s, 11376 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.00248051s, 11376 KB] time for successor generation creation: 0s
+[t=0.00248051s, 11376 KB] Variables: 13
+[t=0.00248051s, 11376 KB] FactPairs: 56
+[t=0.00248051s, 11376 KB] Bytes per state: 4
+[t=0.00248051s, 11376 KB] Initializing symmetries (eager search)
+[t=0.00248051s, 11376 KB] Initializing symmetries
+[t=0.0037271s, 11376 KB] Using Bliss to find group generators
+[t=0.00378888s, 11508 KB] Done initializing symmetries: 0.00130838s
+[t=0.00378888s, 11508 KB] Size of the grounded symmetry graph: 112
+[t=0.00378888s, 11508 KB] Number of search generators (affecting facts): 2
+[t=0.00378888s, 11508 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.00378888s, 11508 KB] Total number of generators: 2
+[t=0.00378888s, 11508 KB] Dumping plans to disk: 1
+[t=0.00378888s, 11508 KB] Dumping plans to a single json file /tmp/tmp29s70bwu.json
+[t=0.00378888s, 11508 KB] Termination criteria with top_k used=1
+[t=0.00378888s, 11508 KB] Termination criteria with top_q used=0
+[t=0.00378888s, 11508 KB] initialize::top-10 search
+[t=0.00378888s, 11508 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.00378888s, 11508 KB] New best heuristic value for blind: 0
+[t=0.00378888s, 11508 KB] g=0, 1 evaluated, 0 expanded
+[t=0.00378888s, 11508 KB] f = 0, 1 evaluated, 0 expanded
+[t=0.00378888s, 11508 KB] Initial heuristic value for blind: 0
+[t=0.00378888s, 11508 KB] pruning method: none
+[t=0.00378888s, 11508 KB] f = 1, 6 evaluated, 1 expanded
+[t=0.00378888s, 11508 KB] f = 2, 17 evaluated, 6 expanded
+[t=0.00378888s, 11508 KB] f = 3, 35 evaluated, 17 expanded
+[t=0.00378888s, 11508 KB] f = 4, 58 evaluated, 35 expanded
+[t=0.00378888s, 11508 KB] f = 5, 89 evaluated, 58 expanded
+[t=0.00378888s, 11508 KB] f = 6, 122 evaluated, 89 expanded
+[t=0.00378888s, 11508 KB] f = 7, 157 evaluated, 122 expanded
+[t=0.00378888s, 11508 KB] f = 8, 197 evaluated, 157 expanded
+[t=0.00378888s, 11508 KB] f = 9, 243 evaluated, 197 expanded
+[t=0.00378888s, 11508 KB] f = 10, 299 evaluated, 243 expanded
+[t=0.00378888s, 11508 KB] f = 11, 358 evaluated, 299 expanded
+[t=0.00644231s, 11508 KB] f = 12, 413 evaluated, 358 expanded
+[t=0.00644231s, 11508 KB] f = 13, 465 evaluated, 413 expanded
+[t=0.00644231s, 11508 KB] f = 14, 511 evaluated, 465 expanded
+[t=0.00644231s, 11644 KB] f = 15, 551 evaluated, 511 expanded
+[t=0.00644231s, 11644 KB] f = 16, 591 evaluated, 551 expanded
+[t=0.00644231s, 11644 KB] f = 17, 633 evaluated, 591 expanded
+[t=0.00644231s, 11644 KB] f = 18, 669 evaluated, 633 expanded
+[t=0.00644231s, 11644 KB] f = 19, 703 evaluated, 669 expanded
+[t=0.00644231s, 11768 KB] f = 20, 735 evaluated, 703 expanded
+[t=0.00644231s, 11768 KB] f = 21, 762 evaluated, 735 expanded
+[t=0.00644231s, 11768 KB] step_astar::Optimal cost:21
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Expanded=761 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Reopened=0 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Evaluated=777 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Evaluations:=777
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Generated=2696 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Dead ends:=0 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Expanded until last jump:=735 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Reopened until last jump:=0 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Evaluated until last jump:=762 state(s).
+[t=0.00644231s, 11768 KB] step[1]::first_astar::Generated until last jump:=2622 state(s).
+[t=0.00644231s, 11768 KB] A* search found the optimal path to 777
+[t=0.00644231s, 11768 KB] step[1]::first_astar::stop=0.00265343
+[t=0.00644231s, 11768 KB] Total first plan time: 0.00644231s
+[t=0.00644231s, 11768 KB] step[1]::step_eppstein::found 10 plans
+[t=0.00644231s, 11768 KB] step[1]::step_eppstein::normal_termination=1
+[t=0.00644231s, 11768 KB] search::total_step_iter=1
+[t=0.00644231s, 11768 KB] search::total_num_astar_calls=1
+[t=0.00644231s, 11768 KB] search::total_num_eppstein_calls=1
+[t=0.00644231s, 11768 KB] search::total astar time=0.00265343s
+[t=0.00644231s, 11768 KB] search::total eppstein time=0.00265343s
+[t=0.00644231s, 11768 KB] Actual search time: 0.00265343s
+[t=0.00644231s, 11768 KB] Found plans: 10
+[t=0.00644231s, 11768 KB] Expanded 761 state(s).
+[t=0.00644231s, 11768 KB] Reopened 0 state(s).
+[t=0.00644231s, 11768 KB] Evaluated 777 state(s).
+[t=0.00644231s, 11768 KB] Evaluations: 777
+[t=0.00644231s, 11768 KB] Generated 2696 state(s).
+[t=0.00644231s, 11768 KB] Dead ends: 0 state(s).
+[t=0.00644231s, 11768 KB] Expanded until last jump: 735 state(s).
+[t=0.00644231s, 11768 KB] Reopened until last jump: 0 state(s).
+[t=0.00644231s, 11768 KB] Evaluated until last jump: 762 state(s).
+[t=0.00644231s, 11768 KB] Generated until last jump: 2622 state(s).
+[t=0.00644231s, 11768 KB] Number of registered states: 785
+[t=0.00644231s, 11768 KB] Int hash set load factor: 785/1024 = 0.766602
+[t=0.00644231s, 11768 KB] Int hash set resizes: 10
+[t=0.00644231s, 11768 KB] Search time: 0.00265343s
+[t=0.00644231s, 11768 KB] Total time: 0.00644231s
+Solution found.
+Peak memory: 11768 KB
+Remove intermediate file output.sas
+search exit code: 0
+
+
+--- stderr ---

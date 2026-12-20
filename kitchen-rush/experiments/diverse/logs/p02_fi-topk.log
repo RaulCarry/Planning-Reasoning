@@ -1,0 +1,647 @@
+
+Parsing...
+Parsing: [0.000s CPU, 0.103s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.010s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.002s wall-clock]
+332 relevant atoms
+428 auxiliary atoms
+760 final queue length
+1015 total queue pushes
+Completing instantiation... [0.000s CPU, 0.002s wall-clock]
+Instantiating: [0.010s CPU, 0.006s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+6 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Computing negative axioms... [0.000s CPU, 0.000s wall-clock]
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.010s CPU, 0.006s wall-clock]
+30 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+14 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.001s wall-clock]
+Reordering and filtering variables...
+21 of 21 variables necessary.
+13 of 31 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 21
+Translator derived variables: 0
+Translator facts: 91
+Translator goal facts: 3
+Translator mutex groups: 13
+Translator total mutex groups size: 65
+Translator operators: 186
+Translator axioms: 0
+Translator task size: 1386
+Translator peak memory: 51972 KB
+Writing output... [0.000s CPU, 0.001s wall-clock]
+Done! [0.020s CPU, 0.121s wall-clock]
+translate exit code: 0
+
+Building causal graph...
+The causal graph is not acyclic.
+21 variables of 21 necessary
+13 of 13 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Initializing mutex computation...
+Mutex computation initialized with 91 fluents.
+iteration for mutex detection and operator pruning
+Initialize m_index fw
+Initialized mvalues forward: reached=441, notReached=7098, spurious=742
+Initialize m_ops fw
+Computing mutexes...
+Mutex computation finished with reached=7467, notReached=72, spurious=742
+0 operators are spurious because were not triggered
+H^2 mutexes added fw: 72, unreachable: 0
+0 of 186 operators detected as spurious
+iteration for mutex detection and operator pruning
+Initialize m_index bw
+Init values regression
+Initialized mvalues backward: reached=3243, notReached=4224, spurious=814
+Initialize m_ops bw
+Computing mutexes...
+Mutex computation finished with reached=7467, notReached=0, spurious=814
+0 operators are spurious because were not triggered
+H^2 mutexes added bw: 0, unreachable: 0
+0 of 186 operators detected as spurious
+Total mutex and disambiguation time: 0.00287 iterations: 2
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Change id of operators: 186
+Change id of mutexes
+Change id of goals
+Change id of initial state
+Remove unreachable facts from variables: 21
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Updating causal graph and pruning unnecessary facts
+21 variables of 21 of 21 necessary
+The causal graph is not acyclic.
+21 variables of 21 necessary
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Building domain transition graphs...
+solveable in poly time 0
+Building successor generator...
+Preprocessor variables: 21
+Preprocessor facts: 91
+Preprocessor derived variables: 0
+Preprocessor operators: 186
+Preprocessor mutex groups: 49
+Preprocessor task size: 1458
+Writing output...
+done
+transform_task exit code: 0
+
+[t=2.4705e-05s, 11512 KB] reading input...
+[t=0.000769798s, 11644 KB] done reading input!
+[t=0.00173478s, 12040 KB] Initializing landmark cut heuristic...
+[t=0.00187734s, 12040 KB] Building successor generator...done!
+[t=0.00199917s, 12176 KB] peak memory difference for successor generator creation: 136 KB
+[t=0.00201461s, 12176 KB] time for successor generation creation: 6.0812e-05s
+[t=0.00203531s, 12176 KB] Variables: 21
+[t=0.00205383s, 12176 KB] FactPairs: 91
+[t=0.00207232s, 12176 KB] Bytes per state: 8
+[t=0.00208665s, 12176 KB] Initializing symmetries (eager search)
+[t=0.00210145s, 12176 KB] Initializing symmetries
+[t=0.0022015s, 12176 KB] Using Bliss to find group generators
+[t=0.00274152s, 12300 KB] Done initializing symmetries: 0.000653046s
+[t=0.00276542s, 12300 KB] Size of the grounded symmetry graph: 298
+[t=0.00277567s, 12300 KB] Number of search generators (affecting facts): 6
+[t=0.00279172s, 12300 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.00280965s, 12300 KB] Total number of generators: 6
+[t=0.00289561s, 12300 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.0030205s, 12300 KB] New best heuristic value for lmcut: 15
+[t=0.00303898s, 12300 KB] g=0, 1 evaluated, 0 expanded
+[t=0.00305741s, 12300 KB] f = 15, 1 evaluated, 0 expanded
+[t=0.00307809s, 12300 KB] Initial heuristic value for lmcut: 15
+[t=0.00313068s, 12300 KB] pruning method: stubborn sets simple
+[t=0.00328614s, 12300 KB] New best heuristic value for lmcut: 14
+[t=0.00330507s, 12300 KB] g=1, 3 evaluated, 1 expanded
+[t=0.00345176s, 12300 KB] New best heuristic value for lmcut: 12
+[t=0.00346972s, 12300 KB] g=1, 6 evaluated, 1 expanded
+[t=0.00406285s, 12300 KB] New best heuristic value for lmcut: 11
+[t=0.00411212s, 12300 KB] g=3, 17 evaluated, 3 expanded
+[t=0.00744704s, 12300 KB] New best heuristic value for lmcut: 10
+[t=0.00750228s, 12300 KB] g=5, 83 evaluated, 17 expanded
+[t=0.00861358s, 12300 KB] New best heuristic value for lmcut: 9
+[t=0.00865125s, 12300 KB] g=6, 111 evaluated, 25 expanded
+[t=0.00977814s, 12300 KB] f = 16, 140 evaluated, 29 expanded
+[t=0.016104s, 12300 KB] f = 17, 296 evaluated, 74 expanded
+[t=0.0273076s, 12300 KB] f = 18, 572 evaluated, 175 expanded
+[t=0.0280645s, 12300 KB] New best heuristic value for lmcut: 8
+[t=0.0280874s, 12300 KB] g=10, 594 evaluated, 178 expanded
+[t=0.0525198s, 12300 KB] f = 19, 1221 evaluated, 413 expanded
+[t=0.0889603s, 12300 KB] f = 20, 2142 evaluated, 835 expanded, 8 reopened
+[t=0.138114s, 12300 KB] f = 21, 3388 evaluated, 1518 expanded, 16 reopened
+[t=0.208366s, 12300 KB] f = 22, 5208 evaluated, 2547 expanded, 19 reopened
+[t=0.209606s, 12300 KB] New best heuristic value for lmcut: 7
+[t=0.209631s, 12300 KB] g=14, 5242 evaluated, 2561 expanded, 19 reopened
+[t=0.214776s, 12300 KB] New best heuristic value for lmcut: 6
+[t=0.214808s, 12300 KB] g=14, 5404 evaluated, 2605 expanded, 19 reopened
+[t=0.290679s, 12432 KB] f = 23, 7343 evaluated, 3977 expanded, 26 reopened
+[t=0.291329s, 12432 KB] New best heuristic value for lmcut: 5
+[t=0.291354s, 12432 KB] g=18, 7366 evaluated, 3983 expanded, 26 reopened
+[t=0.402166s, 12564 KB] f = 24, 10489 evaluated, 5961 expanded, 40 reopened
+[t=0.533549s, 12700 KB] f = 25, 14323 evaluated, 8678 expanded, 56 reopened
+[t=0.689531s, 12964 KB] f = 26, 18937 evaluated, 12170 expanded, 79 reopened
+[t=0.856794s, 13100 KB] f = 27, 24099 evaluated, 16265 expanded, 91 reopened
+[t=1.0344s, 13752 KB] f = 28, 29888 evaluated, 20950 expanded, 98 reopened
+[t=1.22293s, 13764 KB] f = 29, 36387 evaluated, 26409 expanded, 107 reopened
+[t=1.40629s, 14036 KB] f = 30, 43083 evaluated, 32341 expanded, 113 reopened
+[t=1.40669s, 14036 KB] New best heuristic value for lmcut: 4
+[t=1.40672s, 14036 KB] g=26, 43101 evaluated, 32345 expanded, 113 reopened
+[t=1.58311s, 14172 KB] f = 31, 49837 evaluated, 38656 expanded, 116 reopened
+[t=1.74736s, 15336 KB] f = 32, 56206 evaluated, 45037 expanded, 120 reopened
+[t=1.74774s, 15336 KB] New best heuristic value for lmcut: 3
+[t=1.74777s, 15336 KB] g=29, 56231 evaluated, 45043 expanded, 120 reopened
+[t=1.90704s, 15336 KB] f = 33, 63142 evaluated, 51673 expanded, 136 reopened
+[t=1.90716s, 15336 KB] New best heuristic value for lmcut: 2
+[t=1.90717s, 15336 KB] g=31, 63145 evaluated, 51674 expanded, 136 reopened
+[t=1.90721s, 15336 KB] New best heuristic value for lmcut: 1
+[t=1.90721s, 15336 KB] g=32, 63149 evaluated, 51675 expanded, 136 reopened
+[t=1.90725s, 15336 KB] New best heuristic value for lmcut: 0
+[t=1.90727s, 15336 KB] g=33, 63155 evaluated, 51676 expanded, 136 reopened
+[t=1.90729s, 15336 KB] Solution found!
+[t=1.90748s, 15336 KB] Actual search time: 1.90435s
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+take-plate christian plate3 pass (1)
+start-cooking simone soup burner1 stove (1)
+move christian pass stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=1.9075s, 15336 KB] Plan length: 33 step(s).
+[t=1.9075s, 15336 KB] Plan cost: 33
+[t=1.9075s, 15336 KB] Expanded 51677 state(s).
+[t=1.9075s, 15336 KB] Reopened 136 state(s).
+[t=1.9075s, 15336 KB] Evaluated 63158 state(s).
+[t=1.9075s, 15336 KB] Evaluations: 63158
+[t=1.9075s, 15336 KB] Generated 373938 state(s).
+[t=1.9075s, 15336 KB] Dead ends: 231 state(s).
+[t=1.9075s, 15336 KB] Expanded until last jump: 51673 state(s).
+[t=1.9075s, 15336 KB] Reopened until last jump: 136 state(s).
+[t=1.9075s, 15336 KB] Evaluated until last jump: 63142 state(s).
+[t=1.9075s, 15336 KB] Generated until last jump: 373911 state(s).
+[t=1.9075s, 15336 KB] Number of registered states: 63415
+[t=1.9075s, 15336 KB] Int hash set load factor: 63415/131072 = 0.483818
+[t=1.9075s, 15336 KB] Int hash set resizes: 17
+[t=1.9075s, 15336 KB] total successors before pruning: 373938
+[t=1.9075s, 15336 KB] total successors after pruning: 373938
+[t=1.9075s, 15336 KB] Pruning ratio: 0
+[t=1.9075s, 15336 KB] Time for pruning operators: 0.160028s
+[t=1.9075s, 15336 KB] Search time: 1.90461s
+[t=1.9075s, 15336 KB] Total time: 1.9075s
+Solution found.
+Peak memory: 15336 KB
+search exit code: 0
+
+
+
+[t=3.072e-05s, 11512 KB] reading input...
+[t=0.000831548s, 11644 KB] done reading input!
+[t=0.00179802s, 12040 KB] Building successor generator...done!
+[t=0.00194099s, 12040 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.00194771s, 12040 KB] time for successor generation creation: 6.587e-05s
+[t=0.00196513s, 12040 KB] Variables: 21
+[t=0.00198756s, 12040 KB] FactPairs: 91
+[t=0.00200473s, 12040 KB] Bytes per state: 8
+[t=0.00202568s, 12040 KB] Initializing symmetries for extending plans with
+[t=0.00204525s, 12040 KB] Initializing symmetries
+[t=0.00215873s, 12172 KB] Using Bliss to find group generators
+[t=0.00252187s, 12320 KB] Done initializing symmetries: 0.000488932s
+[t=0.00254434s, 12320 KB] Size of the grounded symmetry graph: 299
+[t=0.00255371s, 12320 KB] Number of search generators (affecting facts): 4
+[t=0.00256765s, 12320 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.00258479s, 12320 KB] Total number of generators: 4
+[t=0.00275751s, 12320 KB] Reading plan from file /tmp/planner_runs/ee26d9c7-07b1-4e01-8589-917f85e0f045/sas_plan.1
+[t=0.00279921s, 12320 KB] Adding the found plan:  Creating partial order plans by naively reducing all orders... 
+[t=0.00282023s, 12320 KB] Adding first plan
+[t=0.00286777s, 12320 KB] Done, dumping before the next step
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+take-plate christian plate3 pass (1)
+start-cooking simone soup burner1 stove (1)
+move christian pass stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00306163s, 12320 KB] Plan length: 33 step(s).
+[t=0.00308201s, 12320 KB] Plan cost: 33
+[t=0.00309286s, 12320 KB] Dumped 1 optimal plans for this iteration, found additional 0 plans. [t=0.00309895s]
+[t=0.00309997s, 12320 KB] Done dumping
+[t=0.00311397s, 12320 KB] Starting adding plans in DFS manner, no duplicate detection ... 
+[t=0.00327568s, 12320 KB] Computing the distances!!
+[t=0.00329347s, 12320 KB] Running Dijkstra!
+[t=0.00337843s, 12320 KB] Running Dijkstra for computing distances from init!
+[t=0.00341239s, 12320 KB] Done adding the found plan, dumping the plans so far
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00351568s, 12320 KB] Plan length: 33 step(s).
+[t=0.00353191s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+take-plate christian plate3 pass (1)
+prep simone soup prep-counter (1)
+move christian pass stove (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00360061s, 12320 KB] Plan length: 33 step(s).
+[t=0.00361684s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+take-plate christian plate3 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+move christian pass stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00367095s, 12320 KB] Plan length: 33 step(s).
+[t=0.00368703s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+take-plate christian plate3 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+move christian pass stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00375307s, 12320 KB] Plan length: 33 step(s).
+[t=0.00376935s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00382897s, 12320 KB] Plan length: 33 step(s).
+[t=0.00384504s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+take-plate christian plate3 pass (1)
+move simone prep-counter stove (1)
+move christian pass stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00390228s, 12320 KB] Plan length: 33 step(s).
+[t=0.00391851s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+take-plate christian plate3 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+move christian pass stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.0039856s, 12320 KB] Plan length: 33 step(s).
+[t=0.00400183s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00406039s, 12320 KB] Plan length: 33 step(s).
+[t=0.00407679s, 12320 KB] Plan cost: 33
+take-plate christian plate2 pass (1)
+move akshata stove prep-counter (1)
+fetch-ingredients simone pasta pantry (1)
+move simone pantry prep-counter (1)
+move christian pass stove (1)
+move akshata prep-counter pantry (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+take-plate christian plate1 pass (1)
+move simone stove prep-counter (1)
+fetch-ingredients akshata risotto pantry (1)
+move akshata pantry prep-counter (1)
+prep akshata risotto prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move akshata prep-counter stove (1)
+move christian pass stove (1)
+move simone pantry prep-counter (1)
+start-cooking akshata risotto burner1 stove (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+start-cooking simone soup burner1 stove (1)
+plate-dish christian soup plate3 burner1 stove (1)
+move christian stove pass (1)
+serve christian soup plate3 pass (1)
+[t=0.00414183s, 12320 KB] Plan length: 33 step(s).
+[t=0.00415806s, 12320 KB] Plan cost: 33
+[t=0.00417644s, 12320 KB] Dumped 10 optimal plans for this iteration, found additional 0 plans. [t=0.00418541s]
+[t=0.00419455s, 12320 KB] Done dumping the plans
+[t=0.00423079s, 12320 KB] Extending partial order plans with symmetries... Done extending partial order plans with symmetries
+[t=0.00424847s, 12320 KB] Dumping plans before reformulation 
+[t=0.00426539s, 12320 KB] Dumped 10 optimal plans for this iteration, found additional 0 plans. [t=0.00427405s]
+[t=0.00428298s, 12320 KB] Done dumping plans before reformulation
+Solution found.
+Peak memory: 12320 KB
+search exit code: 0
+
+
+
+--- stderr ---

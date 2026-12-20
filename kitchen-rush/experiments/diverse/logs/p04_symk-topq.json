@@ -1,0 +1,9 @@
+{
+ "problem": "p04",
+ "config": "symk-topq",
+ "description": "SymK top-quality, q=1.0 (count all optimal loopless plans)",
+ "time_limit_s": 300,
+ "wall_time_s": 300.85,
+ "reported_plan_count": 0,
+ "plans": []
+}

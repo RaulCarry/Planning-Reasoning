@@ -1,0 +1,36 @@
+{
+ "problem": "p01",
+ "config": "symk-topq",
+ "description": "SymK top-quality, q=1.0 (count all optimal loopless plans)",
+ "time_limit_s": 300,
+ "wall_time_s": 17.34,
+ "reported_plan_count": 62652,
+ "plans": [
+  {
+   "cost": 21,
+   "actions": [
+    "take-plate christian plate2 pass",
+    "fetch-ingredients simone soup pantry",
+    "move simone pantry prep-counter",
+    "prep simone soup prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone soup burner1 stove",
+    "move christian pass stove",
+    "plate-dish christian soup plate2 burner1 stove",
+    "move christian stove pass",
+    "serve christian soup plate2 pass",
+    "take-plate christian plate1 pass",
+    "move simone stove prep-counter",
+    "move simone prep-counter pantry",
+    "move christian pass stove",
+    "fetch-ingredients simone pasta pantry",
+    "move simone pantry prep-counter",
+    "move simone prep-counter stove",
+    "start-cooking simone pasta burner1 stove",
+    "plate-dish christian pasta plate1 burner1 stove",
+    "move christian stove pass",
+    "serve christian pasta plate1 pass"
+   ]
+  }
+ ]
+}

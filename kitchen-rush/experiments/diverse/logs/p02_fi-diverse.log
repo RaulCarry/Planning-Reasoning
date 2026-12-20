@@ -1,0 +1,541 @@
+
+Parsing...
+Parsing: [0.000s CPU, 0.003s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.002s wall-clock]
+332 relevant atoms
+428 auxiliary atoms
+760 final queue length
+1015 total queue pushes
+Completing instantiation... [0.010s CPU, 0.002s wall-clock]
+Instantiating: [0.010s CPU, 0.005s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+6 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.010s CPU, 0.003s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Computing negative axioms... [0.000s CPU, 0.000s wall-clock]
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.000s CPU, 0.006s wall-clock]
+30 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+14 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.001s wall-clock]
+Reordering and filtering variables...
+21 of 21 variables necessary.
+13 of 31 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 21
+Translator derived variables: 0
+Translator facts: 91
+Translator goal facts: 3
+Translator mutex groups: 13
+Translator total mutex groups size: 65
+Translator operators: 186
+Translator axioms: 0
+Translator task size: 1386
+Translator peak memory: 51972 KB
+Writing output... [0.010s CPU, 0.001s wall-clock]
+Done! [0.030s CPU, 0.021s wall-clock]
+translate exit code: 0
+
+Building causal graph...
+The causal graph is not acyclic.
+21 variables of 21 necessary
+13 of 13 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Initializing mutex computation...
+Mutex computation initialized with 91 fluents.
+iteration for mutex detection and operator pruning
+Initialize m_index fw
+Initialized mvalues forward: reached=441, notReached=7098, spurious=742
+Initialize m_ops fw
+Computing mutexes...
+Mutex computation finished with reached=7467, notReached=72, spurious=742
+0 operators are spurious because were not triggered
+H^2 mutexes added fw: 72, unreachable: 0
+0 of 186 operators detected as spurious
+iteration for mutex detection and operator pruning
+Initialize m_index bw
+Init values regression
+Initialized mvalues backward: reached=3243, notReached=4224, spurious=814
+Initialize m_ops bw
+Computing mutexes...
+Mutex computation finished with reached=7467, notReached=0, spurious=814
+0 operators are spurious because were not triggered
+H^2 mutexes added bw: 0, unreachable: 0
+0 of 186 operators detected as spurious
+Total mutex and disambiguation time: 0.002898 iterations: 2
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Change id of operators: 186
+Change id of mutexes
+Change id of goals
+Change id of initial state
+Remove unreachable facts from variables: 21
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Updating causal graph and pruning unnecessary facts
+21 variables of 21 of 21 necessary
+The causal graph is not acyclic.
+21 variables of 21 necessary
+49 of 49 mutex groups necessary.
+186 of 186 operators necessary.
+0 of 0 axiom rules necessary.
+Building domain transition graphs...
+solveable in poly time 0
+Building successor generator...
+Preprocessor variables: 21
+Preprocessor facts: 91
+Preprocessor derived variables: 0
+Preprocessor operators: 186
+Preprocessor mutex groups: 49
+Preprocessor task size: 1458
+Writing output...
+done
+transform_task exit code: 0
+
+[t=2.515e-05s, 11512 KB] reading input...
+[t=0.000786779s, 11644 KB] done reading input!
+[t=0.00188064s, 12040 KB] Initializing landmark count heuristic...
+[t=0.00192433s, 12040 KB] Generating landmark graph...
+[t=0.00195413s, 12040 KB] Building a landmark graph with reasonable orders.
+[t=0.00198218s, 12040 KB] Initializing Exploration...
+[t=0.00207691s, 12172 KB] Generating landmarks using the RPG/SAS+ approach
+Removed 0 reasonable or obedient reasonable orders
+[t=0.00276447s, 12172 KB] Landmarks generation time: 0.000809074s
+[t=0.00278982s, 12172 KB] Discovered 20 landmarks, of which 10 are disjunctive and 0 are conjunctive.
+[t=0.00280698s, 12172 KB] 34 edges
+[t=0.00282434s, 12172 KB] approx. reasonable orders
+[t=0.00284901s, 12172 KB] approx. obedient reasonable orders
+[t=0.00286962s, 12172 KB] Removed 0 reasonable or obedient reasonable orders
+[t=0.00288696s, 12172 KB] Landmarks generation time: 0.000960361s
+[t=0.00290477s, 12172 KB] Discovered 20 landmarks, of which 10 are disjunctive and 0 are conjunctive.
+[t=0.00292172s, 12172 KB] 36 edges
+[t=0.00293882s, 12172 KB] Landmark graph generation time: 0.00102318s
+[t=0.00295587s, 12172 KB] Landmark graph contains 20 landmarks, of which 10 are disjunctive and 0 are conjunctive.
+[t=0.00297263s, 12172 KB] Landmark graph contains 36 orderings.
+[t=0.00310954s, 12172 KB] Simplifying 423 unary operators... done! [423 unary operators]
+[t=0.0033358s, 12172 KB] time to simplify: 0.000243416s
+[t=0.00338142s, 12172 KB] Initializing additive heuristic...
+[t=0.00340071s, 12172 KB] Initializing FF heuristic...
+[t=0.00342041s, 12172 KB] Initializing extended DTGs
+[t=0.00344905s, 12172 KB] Initializing Red-Black Fact Following heuristic...
+[t=0.00351012s, 12172 KB] Initializing novelty heuristic...
+[t=0.00352911s, 12172 KB] Done initializing novelty heuristic
+[t=0.003615s, 12172 KB] Building successor generator...done!
+[t=0.00373323s, 12172 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.00374764s, 12172 KB] time for successor generation creation: 7.5354e-05s
+[t=0.00376737s, 12172 KB] Variables: 21
+[t=0.003784s, 12172 KB] FactPairs: 91
+[t=0.00380076s, 12172 KB] Bytes per state: 8
+[t=0.00390113s, 12172 KB] Conducting lazy best first search, (real) bound = 2147483647
+[t=0.0039664s, 12172 KB] 5 initial landmarks, 3 goal landmarks
+[t=0.00398117s, 12172 KB] Extract plan from the heuristic: yes
+[t=0.00400094s, 12172 KB] Running A* instead of Dijkstra. Using the distances ignoring outside conditions for heuristic estimates.
+[t=0.00401794s, 12172 KB] Initializing Red-Black task...
+[t=0.00403508s, 12172 KB] Initializing Red-Black task core...
+[t=0.00405221s, 12172 KB] Adding 186 operators to extended DTGs
+[t=0.00414105s, 12172 KB] Checking invertibility...
+[t=0.00418395s, 12172 KB] Done checking invertibility
+[t=0.00420075s, 12172 KB] Number of invertible variables is 3
+[t=0.00421773s, 12172 KB] Checking connectivity...
+[t=0.00429839s, 12172 KB] Done checking connectivity
+[t=0.00432453s, 12172 KB] Finished initializing Red-Black task core
+[t=0.00434401s, 12172 KB] Total number of invertible variables is 3
+[t=0.00436417s, 12172 KB] building causal graph...done! [t=8.5365e-05s]
+[t=0.00446757s, 12172 KB] Invertible variables connection status: no
+[t=0.00449277s, 12172 KB] Invertible variables without leafs connection status: no
+[t=0.00450958s, 12172 KB] Invertible variables with one directional connection status: no
+[t=0.00452711s, 12172 KB] Setting black variables...
+[t=0.00455236s, 12172 KB] Use connected is set to False
+[t=0.00459371s, 12172 KB] ---------------------------------------------------------------------------------------
+[t=0.0046179s, 12172 KB] { Atom chef-at(simone, pantry), Atom chef-at(simone, pass), Atom chef-at(simone, prep-counter), Atom chef-at(simone, sink), Atom chef-at(simone, stove) } is invertible, marked black [root], all pairs connected
+[t=0.00464045s, 12172 KB] { Atom chef-at(christian, pantry), Atom chef-at(christian, pass), Atom chef-at(christian, prep-counter), Atom chef-at(christian, sink), Atom chef-at(christian, stove) } is invertible, marked black [root], all pairs connected
+[t=0.00465246s, 12172 KB] { Atom chef-at(akshata, pantry), Atom chef-at(akshata, pass), Atom chef-at(akshata, prep-counter), Atom chef-at(akshata, sink), Atom chef-at(akshata, stove) } is invertible, marked black [root], all pairs connected
+[t=0.00466993s, 12172 KB] { Atom needs-prep(soup), Atom prepped(soup) } is not invertible, marked red [0 side effects]
+[t=0.00471505s, 12172 KB] { Atom needs-prep(risotto), Atom prepped(risotto) } is not invertible, marked red [0 side effects]
+[t=0.00473661s, 12172 KB] { Atom plate-at(plate2, pass), NegatedAtom plate-at(plate2, pass) } is not invertible, marked red [3 side effects]
+[t=0.00475966s, 12172 KB] { Atom plate-at(plate3, pass), NegatedAtom plate-at(plate3, pass) } is not invertible, marked red [3 side effects]
+[t=0.00478259s, 12172 KB] { Atom plate-at(plate4, sink), NegatedAtom plate-at(plate4, sink) } is not invertible, marked red [3 side effects]
+[t=0.00480196s, 12172 KB] { Atom plate-at(plate1, pass), NegatedAtom plate-at(plate1, pass) } is not invertible, marked red [3 side effects]
+[t=0.0048205s, 12172 KB] { Atom carrying-plate(akshata, plate1), Atom carrying-plate(akshata, plate2), Atom carrying-plate(akshata, plate3), Atom carrying-plate(akshata, plate4), Atom hands-free(akshata), <none of those> } is not invertible, marked red [9 side effects]
+[t=0.00483871s, 12172 KB] { Atom clean(plate1), <none of those> } is not invertible, marked red [5 side effects]
+[t=0.00485679s, 12172 KB] { Atom clean(plate2), <none of those> } is not invertible, marked red [5 side effects]
+[t=0.0048753s, 12172 KB] { Atom carrying-plate(christian, plate1), Atom carrying-plate(christian, plate2), Atom carrying-plate(christian, plate3), Atom carrying-plate(christian, plate4), Atom hands-free(christian), <none of those> } is not invertible, marked red [9 side effects]
+[t=0.00489335s, 12172 KB] { Atom clean(plate3), <none of those> } is not invertible, marked red [5 side effects]
+[t=0.00491157s, 12172 KB] { Atom clean(plate4), Atom dirty(plate4), <none of those> } is not invertible, marked red [5 side effects]
+[t=0.0049312s, 12172 KB] { Atom carrying-plate(simone, plate1), Atom carrying-plate(simone, plate2), Atom carrying-plate(simone, plate3), Atom carrying-plate(simone, plate4), Atom hands-free(simone), <none of those> } is not invertible, marked red [9 side effects]
+[t=0.00494949s, 12172 KB] { Atom burner-free(burner1), NegatedAtom burner-free(burner1) } is not invertible, marked red [10 side effects]
+[t=0.00496737s, 12172 KB] { Atom burner-free(burner2), NegatedAtom burner-free(burner2) } is not invertible, marked red [10 side effects]
+[t=0.00498577s, 12172 KB] { Atom carrying(akshata, pasta), Atom carrying(christian, pasta), Atom carrying(simone, pasta), Atom ingredients-at(pasta, pantry), Atom on-burner(pasta, burner1), Atom on-burner(pasta, burner2), Atom on-plate(pasta, plate1), Atom on-plate(pasta, plate2), Atom on-plate(pasta, plate3), Atom on-plate(pasta, plate4), Atom served(pasta) } is not invertible, marked red [9 side effects]
+[t=0.00500607s, 12172 KB] { Atom carrying(akshata, risotto), Atom carrying(christian, risotto), Atom carrying(simone, risotto), Atom ingredients-at(risotto, pantry), Atom on-burner(risotto, burner1), Atom on-burner(risotto, burner2), Atom on-plate(risotto, plate1), Atom on-plate(risotto, plate2), Atom on-plate(risotto, plate3), Atom on-plate(risotto, plate4), Atom served(risotto) } is not invertible, marked red [9 side effects]
+[t=0.00502933s, 12172 KB] { Atom carrying(akshata, soup), Atom carrying(christian, soup), Atom carrying(simone, soup), Atom ingredients-at(soup, pantry), Atom on-burner(soup, burner1), Atom on-burner(soup, burner2), Atom on-plate(soup, plate1), Atom on-plate(soup, plate2), Atom on-plate(soup, plate3), Atom on-plate(soup, plate4), Atom served(soup) } is not invertible, marked red [9 side effects]
+[t=0.00505035s, 12172 KB] ---------------------------------------------------------------------------------------
+[t=0.00507042s, 12172 KB] Total number of black variables is 3
+[t=0.00509077s, 12172 KB] Total number of black root variables is 3
+[t=0.0051084s, 12172 KB] Total number of variables is 21
+[t=0.00512554s, 12172 KB] Total number of variables with all pairs of values connected is 3
+[t=0.0051425s, 12172 KB] Total number of variables with all values connected to goal is 0
+[t=0.00515946s, 12172 KB] Total number of black variables with strongly connected parents only is 0
+[t=0.00517609s, 12172 KB] Maximal number of side effects for black variable is 0
+[t=0.00519272s, 12172 KB] ---------------------------------------------------------------------------------------
+[t=0.00520934s, 12172 KB] Black DAG usage status: no
+[t=0.00522795s, 12172 KB] Finished initializing Red-Black task
+[t=0.00530619s, 12172 KB] Counting red preconditions..
+[t=0.00533687s, 12172 KB] Preparing for red fact following..
+[t=0.00535401s, 12172 KB] Setting use black reachable for black variables..
+[t=0.00537197s, 12172 KB] Keeping achieving operators for red facts..
+[t=0.0054269s, 12172 KB] Initializing black variables...
+[t=0.00544549s, 12172 KB] Adding edges to forward graph, for the later calculation of missing values
+[t=0.00546747s, 12172 KB] Precalculating all pair shortest paths
+[t=0.00549108s, 12172 KB] Finished initializing Red-Black Fact Following heuristic
+[t=0.00558447s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 15
+[t=0.00560772s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 20
+[t=0.00562499s, 12172 KB] New best heuristic value for novelty(eval = hrb, type = separate_both): 0
+[t=0.00563493s, 12172 KB] g=0, 1 evaluated, 0 expanded
+[t=0.00565947s, 12172 KB] Initial heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 15
+[t=0.00567637s, 12172 KB] Initial heuristic value for rb(dag = from_coloring, extract_plan = true): 20
+[t=0.00570211s, 12172 KB] Initial heuristic value for novelty(eval = hrb, type = separate_both): 0
+[t=0.0057676s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 14
+[t=0.00578519s, 12172 KB] g=1, 2 evaluated, 1 expanded
+[t=0.00590793s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 13
+[t=0.0059255s, 12172 KB] g=2, 4 evaluated, 3 expanded
+[t=0.00617492s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 12
+[t=0.00619546s, 12172 KB] g=3, 10 evaluated, 9 expanded
+[t=0.00650973s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 19
+[t=0.00653048s, 12172 KB] g=5, 18 evaluated, 17 expanded
+[t=0.00668319s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 11
+[t=0.00672068s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 18
+[t=0.00672939s, 12172 KB] g=6, 22 evaluated, 21 expanded
+[t=0.00678617s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 17
+[t=0.0068039s, 12172 KB] g=7, 23 evaluated, 22 expanded
+[t=0.00706432s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 16
+[t=0.00707968s, 12172 KB] g=7, 31 evaluated, 30 expanded
+[t=0.00712339s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 15
+[t=0.0071383s, 12172 KB] g=8, 32 evaluated, 31 expanded
+[t=0.00737017s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 14
+[t=0.00738987s, 12172 KB] g=9, 39 evaluated, 38 expanded
+[t=0.0074698s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 10
+[t=0.00748662s, 12172 KB] g=11, 41 evaluated, 40 expanded
+[t=0.00762818s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 9
+[t=0.00764533s, 12172 KB] g=12, 45 evaluated, 44 expanded
+[t=0.0079122s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 8
+[t=0.00793178s, 12172 KB] g=14, 53 evaluated, 52 expanded
+[t=0.00936863s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 7
+[t=0.0093952s, 12172 KB] g=17, 101 evaluated, 100 expanded
+[t=0.00943867s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 13
+[t=0.00945432s, 12172 KB] g=18, 102 evaluated, 101 expanded
+[t=0.00949242s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 12
+[t=0.00950675s, 12172 KB] g=19, 103 evaluated, 102 expanded
+[t=0.00955285s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 6
+[t=0.00956984s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 11
+[t=0.00957947s, 12172 KB] g=20, 104 evaluated, 103 expanded
+[t=0.0096197s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 5
+[t=0.00963683s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 10
+[t=0.00965372s, 12172 KB] g=21, 105 evaluated, 104 expanded
+[t=0.00975549s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 8
+[t=0.00977474s, 12172 KB] g=22, 108 evaluated, 107 expanded
+[t=0.00983339s, 12172 KB] New best heuristic value for lmcount(lm_reasonable_orders_hps(lm_rhw), pref = true): 4
+[t=0.00985068s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 7
+[t=0.00986799s, 12172 KB] g=23, 109 evaluated, 108 expanded
+[t=0.0099782s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 6
+[t=0.00999534s, 12172 KB] g=24, 114 evaluated, 113 expanded
+[t=0.0101197s, 12172 KB] New best heuristic value for rb(dag = from_coloring, extract_plan = true): 5
+[t=0.0101348s, 12172 KB] g=25, 121 evaluated, 120 expanded
+[t=0.0101785s, 12172 KB] Cost to: 26, cost from: 8 the total is: 34
+[t=0.0101957s, 12172 KB] Solution found by the heuristic!
+[t=0.0102144s, 12172 KB] Cost to: 26, cost from: 8 the total is: 34
+[t=0.0102313s, 12172 KB] Solution found by the heuristic!
+[t=0.0102493s, 12172 KB] Actual search time: 0.00628173s
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner1 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate2 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian risotto plate2 burner1 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian risotto plate2 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner2 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate3 burner1 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate1 pass (1)
+move christian stove pass (1)
+serve christian pasta plate3 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate1 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate1 pass (1)
+[t=0.010267s, 12172 KB] Plan length: 34 step(s).
+[t=0.010267s, 12172 KB] Plan cost: 34
+[t=0.010267s, 12172 KB] Expanded 121 state(s).
+[t=0.010267s, 12172 KB] Reopened 0 state(s).
+[t=0.010267s, 12172 KB] Evaluated 122 state(s).
+[t=0.010267s, 12172 KB] Evaluations: 244
+[t=0.010267s, 12172 KB] Generated 1003 state(s).
+[t=0.010267s, 12172 KB] Dead ends: 0 state(s).
+[t=0.010267s, 12172 KB] Number of registered states: 122
+[t=0.010267s, 12172 KB] Int hash set load factor: 122/128 = 0.953125
+[t=0.010267s, 12172 KB] Int hash set resizes: 7
+[t=0.010267s, 12172 KB] Search time: 0.00636651s
+[t=0.010267s, 12172 KB] Total time: 0.010267s
+Solution found.
+Peak memory: 12172 KB
+search exit code: 0
+
+
+
+[t=3.2418e-05s, 11512 KB] reading input...
+[t=0.000984693s, 11644 KB] done reading input!
+[t=0.00220619s, 12040 KB] Building successor generator...done!
+[t=0.00234057s, 12040 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.00234822s, 12040 KB] time for successor generation creation: 6.9148e-05s
+[t=0.0023578s, 12040 KB] Variables: 21
+[t=0.00236733s, 12040 KB] FactPairs: 91
+[t=0.00237341s, 12040 KB] Bytes per state: 8
+[t=0.00238263s, 12040 KB] Initializing symmetries for extending plans with
+[t=0.00242203s, 12040 KB] Initializing symmetries
+[t=0.00256294s, 12172 KB] Using Bliss to find group generators
+[t=0.00290911s, 12320 KB] Done initializing symmetries: 0.000496571s
+[t=0.00292023s, 12320 KB] Size of the grounded symmetry graph: 299
+[t=0.00292717s, 12320 KB] Number of search generators (affecting facts): 4
+[t=0.00293339s, 12320 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.00293951s, 12320 KB] Total number of generators: 4
+[t=0.0031325s, 12320 KB] Reading plan from file /tmp/planner_runs/2cfc0ba7-baf4-42b3-8fce-d885e897851b/sas_plan.1
+[t=0.0031564s, 12320 KB] Adding plans... 
+[t=0.003168s, 12320 KB] Finding symmetric plans... 
+[t=0.00317907s, 12320 KB] done! [t=0.00318433s]
+[t=0.00318572s, 12320 KB] Dumping 5 plans before reformulation 
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner1 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate2 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian risotto plate2 burner1 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian risotto plate2 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner2 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate3 burner1 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate1 pass (1)
+move christian stove pass (1)
+serve christian pasta plate3 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate1 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate1 pass (1)
+[t=0.0033873s, 12320 KB] Plan length: 34 step(s).
+[t=0.00340795s, 12320 KB] Plan cost: 34
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate2 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian soup plate2 burner1 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian soup plate2 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner2 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate3 burner1 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate1 pass (1)
+move christian stove pass (1)
+serve christian pasta plate3 pass (1)
+move akshata pass stove (1)
+plate-dish akshata risotto plate1 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata risotto plate1 pass (1)
+[t=0.00349357s, 12320 KB] Plan length: 34 step(s).
+[t=0.00350013s, 12320 KB] Plan cost: 34
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner1 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate3 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian risotto plate3 burner1 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian risotto plate3 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner2 stove (1)
+take-plate christian plate2 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate2 burner1 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate1 pass (1)
+move christian stove pass (1)
+serve christian pasta plate2 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate1 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate1 pass (1)
+[t=0.00355873s, 12320 KB] Plan length: 34 step(s).
+[t=0.00356477s, 12320 KB] Plan cost: 34
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner1 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate1 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian risotto plate1 burner1 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian risotto plate1 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner1 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner2 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate3 burner1 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate2 pass (1)
+move christian stove pass (1)
+serve christian pasta plate3 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate2 burner2 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate2 pass (1)
+[t=0.00362019s, 12320 KB] Plan length: 34 step(s).
+[t=0.00362635s, 12320 KB] Plan cost: 34
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep-counter (1)
+prep simone risotto prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone risotto burner2 stove (1)
+move simone stove prep-counter (1)
+take-plate christian plate2 pass (1)
+move simone prep-counter pantry (1)
+move christian pass stove (1)
+fetch-ingredients simone pasta pantry (1)
+plate-dish christian risotto plate2 burner2 stove (1)
+move simone pantry prep-counter (1)
+move christian stove pass (1)
+serve christian risotto plate2 pass (1)
+move simone prep-counter stove (1)
+start-cooking simone pasta burner2 stove (1)
+move simone stove prep-counter (1)
+move simone prep-counter pantry (1)
+fetch-ingredients simone soup pantry (1)
+move simone pantry prep-counter (1)
+prep simone soup prep-counter (1)
+move simone prep-counter stove (1)
+start-cooking simone soup burner1 stove (1)
+take-plate christian plate3 pass (1)
+move christian pass stove (1)
+plate-dish christian pasta plate3 burner2 stove (1)
+move akshata stove pass (1)
+take-plate akshata plate1 pass (1)
+move christian stove pass (1)
+serve christian pasta plate3 pass (1)
+move akshata pass stove (1)
+plate-dish akshata soup plate1 burner1 stove (1)
+move akshata stove pass (1)
+serve akshata soup plate1 pass (1)
+[t=0.00368105s, 12320 KB] Plan length: 34 step(s).
+[t=0.00368701s, 12320 KB] Plan cost: 34
+[t=0.00369309s, 12320 KB] Done dumping plans before reformulation
+Solution found.
+Peak memory: 12320 KB
+search exit code: 0
+
+
+
+--- stderr ---

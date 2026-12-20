@@ -80,15 +80,17 @@ Observations for the slides:
 
 ## How the variants plug in
 
-**Diverse planning.** Run top-k / top-quality planners (ForbidIterative, K*,
-SymK) on p01 and p02, where optimal search is feasible. Many plans of the same
-cost differ in who does what (which chef preps, which burner, which plate) or in
-the order of dishes. Compute stability / uniqueness similarity between plans and
-discuss that much of the diversity is "symmetric" (same schedule, chefs swapped).
-An idea worth trying: a domain variant with chef specialisations
-(e.g. `(can-prep ?c ?d)`) to break symmetry and get more meaningful diversity.
-p03/p04 can be used with satisficing diverse planners (FI with a greedy base
-planner) to show the scaling limits.
+**Diverse planning (done).** ForbidIterative, K* and SymK run on p01-p04
+(top-k k=10, top-quality q=1.0, unordered top-quality, diverse k=5; 300 s, 3 GB).
+Full table and discussion: [`kitchen-rush/results_diverse.md`](kitchen-rush/results_diverse.md),
+scripts and plans: [`kitchen-rush/experiments/diverse/`](kitchen-rush/experiments/diverse/).
+- Top-k plans are mostly the same actions reordered (FI: 10 optimal plans, 1 distinct action set).
+- p01 has **62,652 optimal plans** (SymK), but only **2** up to reordering (K* unordered top-q),
+  and those only swap two identical plates.
+- K*'s symmetry pruning finds 10 optimal p03 plans in 4.5 s (A* blind: 67 s for one).
+- Limits: top-quality only finishes p01, and every optimal method fails on p04. FI diverse
+  (satisficing) still gives 5 plans of cost 96 on p04 in 0.6 s, but some of its "diversity"
+  is detours (stability similarity can't tell useful from useless differences).
 
 **GenAI.** Give an LLM the domain plus a natural-language order (e.g. "table 4
 wants two risottos and a soup, burner 2 is broken, plate 3 is dirty") and ask it

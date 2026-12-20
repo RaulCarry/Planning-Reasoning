@@ -1,0 +1,177 @@
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: 299s
+INFO     translator memory limit: None
+INFO     translator command line string: /root/dpenv/bin/python3 /root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin/translate/translate.py /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p03.pddl --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.003s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.010s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.000s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.002s wall-clock]
+396 relevant atoms
+472 auxiliary atoms
+868 final queue length
+1202 total queue pushes
+Completing instantiation... [0.010s CPU, 0.004s wall-clock]
+Instantiating: [0.020s CPU, 0.008s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.000s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+6 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.004s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Computing negative axioms... [0.000s CPU, 0.000s wall-clock]
+Processing axioms: [0.000s CPU, 0.000s wall-clock]
+Translating task: [0.010s CPU, 0.003s wall-clock]
+36 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+16 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.002s wall-clock]
+Reordering and filtering variables...
+23 of 23 variables necessary.
+13 of 36 mutex groups necessary.
+234 of 234 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.001s wall-clock]
+Translator variables: 23
+Translator derived variables: 0
+Translator facts: 104
+Translator goal facts: 4
+Translator mutex groups: 13
+Translator total mutex groups size: 74
+Translator operators: 234
+Translator axioms: 0
+Translator task size: 1756
+Translator peak memory: 51780 KB
+Writing output... [0.000s CPU, 0.001s wall-clock]
+Done! [0.030s CPU, 0.022s wall-clock]
+translate exit code: 0
+
+INFO     Running search (/root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin).
+INFO     search stdin: output.sas
+INFO     search time limit: 299s
+INFO     search memory limit: None
+INFO     search command line string: /root/dpenv/lib/python3.13/site-packages/kstar_planner/builds/release/bin/downward --symmetries 'sym=structural_symmetries(time_bound=0,search_symmetries=oss,stabilize_initial_state=false,keep_operator_symmetries=true)' --search 'kstar(blind(), q=1.0, max_time=300, find_unordered_plans=true, dump_plan_files=false, json_file_to_dump=/tmp/tmpssdpng9m.json, symmetries=sym, pruning=limited_pruning(pruning=atom_centric_stubborn_sets(use_sibling_shortcut=true, atom_selection_strategy=quick_skip)))' --internal-plan-file sas_plan < output.sas
+[t=0s, 10980 KB] reading input...
+[t=0s, 11252 KB] done reading input!
+[t=0s, 11516 KB] Initializing blind search heuristic...
+[t=0s, 11516 KB] Building successor generator...done!
+[t=0s, 11516 KB] peak memory difference for successor generator creation: 0 KB
+[t=0s, 11516 KB] time for successor generation creation: 0s
+[t=0s, 11516 KB] Variables: 24
+[t=0s, 11516 KB] FactPairs: 129
+[t=0s, 11516 KB] Bytes per state: 8
+[t=0s, 11516 KB] Initializing symmetries (eager search)
+[t=0s, 11516 KB] Initializing symmetries
+[t=0.00375466s, 11652 KB] Using Bliss to find group generators
+[t=0.00397451s, 11936 KB] Done initializing symmetries: 0.00397451s
+[t=0.00397451s, 11936 KB] Size of the grounded symmetry graph: 388
+[t=0.00397451s, 11936 KB] Number of search generators (affecting facts): 7
+[t=0.00397451s, 11936 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.00397451s, 11936 KB] Total number of generators: 7
+[t=0.00397451s, 11936 KB] Dumping plans to disk: 1
+[t=0.00397451s, 11936 KB] Dumping plans to a single json file /tmp/tmpssdpng9m.json
+[t=0.00397451s, 11936 KB] Termination criteria with top_k used=0
+[t=0.00397451s, 11936 KB] Termination criteria with top_q used=1
+[t=0.00397451s, 11936 KB] initialize::top-2147483647 search
+[t=0.00397451s, 11936 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.00397451s, 11936 KB] New best heuristic value for blind: 0
+[t=0.00397451s, 11936 KB] g=0, 1 evaluated, 0 expanded
+[t=0.00397451s, 11936 KB] f = 0, 1 evaluated, 0 expanded
+[t=0.00397451s, 11936 KB] Initial heuristic value for blind: 0
+[t=0.00397451s, 11936 KB] pruning method: atom-centric stubborn sets
+[t=0.00397451s, 11936 KB] pruning method: limited
+[t=0.00397451s, 11936 KB] f = 1, 9 evaluated, 1 expanded
+[t=0.00397451s, 11936 KB] f = 2, 36 evaluated, 9 expanded
+[t=0.00397451s, 11936 KB] f = 3, 98 evaluated, 36 expanded
+[t=0.00397451s, 11936 KB] f = 4, 231 evaluated, 98 expanded
+[t=0.00795194s, 11936 KB] f = 5, 467 evaluated, 231 expanded
+[t=0.0118748s, 12072 KB] f = 6, 837 evaluated, 467 expanded
+[t=0.0198741s, 12704 KB] f = 7, 1393 evaluated, 837 expanded
+[t=0.0238749s, 12952 KB] Pruning ratio after 1000 calls: 0
+[t=0.0238749s, 12952 KB] -- pruning ratio is lower than minimum pruning ratio (0.2) -> switching off pruning
+[t=0.0278573s, 13456 KB] f = 8, 2156 evaluated, 1393 expanded
+[t=0.0398565s, 14488 KB] f = 9, 3159 evaluated, 2156 expanded
+[t=0.0518561s, 15868 KB] f = 10, 4446 evaluated, 3159 expanded
+[t=0.0718584s, 17628 KB] f = 11, 6057 evaluated, 4446 expanded
+[t=0.0958597s, 19928 KB] f = 12, 8015 evaluated, 6057 expanded
+[t=0.12386s, 22612 KB] f = 13, 10377 evaluated, 8015 expanded
+[t=0.159857s, 25760 KB] f = 14, 13199 evaluated, 10377 expanded
+[t=0.203781s, 29704 KB] f = 15, 16533 evaluated, 13199 expanded
+[t=0.263061s, 34140 KB] f = 16, 20397 evaluated, 16533 expanded
+[t=0.33106s, 39232 KB] f = 17, 24794 evaluated, 20397 expanded
+[t=0.407007s, 45104 KB] f = 18, 29710 evaluated, 24794 expanded
+[t=0.494924s, 51892 KB] f = 19, 35066 evaluated, 29710 expanded
+[t=0.590409s, 58992 KB] f = 20, 40862 evaluated, 35066 expanded
+[t=0.698323s, 66624 KB] f = 21, 47228 evaluated, 40862 expanded
+[t=0.81016s, 74928 KB] f = 22, 54227 evaluated, 47228 expanded
+[t=0.937973s, 84648 KB] f = 23, 61733 evaluated, 54227 expanded
+[t=1.07791s, 94420 KB] f = 24, 69664 evaluated, 61733 expanded
+[t=1.21791s, 104860 KB] f = 25, 77995 evaluated, 69664 expanded
+[t=1.37359s, 115724 KB] f = 26, 86595 evaluated, 77995 expanded
+[t=1.53358s, 126836 KB] f = 27, 95323 evaluated, 86595 expanded
+[t=1.69356s, 138068 KB] f = 28, 104173 evaluated, 95323 expanded
+[t=1.86539s, 150604 KB] f = 29, 113223 evaluated, 104173 expanded
+[t=2.03325s, 162244 KB] f = 30, 122375 evaluated, 113223 expanded
+[t=2.2203s, 174004 KB] f = 31, 131412 evaluated, 122375 expanded
+[t=2.44743s, 185788 KB] f = 32, 140292 evaluated, 131412 expanded
+[t=2.6778s, 197184 KB] f = 33, 148990 evaluated, 140292 expanded
+[t=2.91718s, 208416 KB] f = 34, 157277 evaluated, 148990 expanded
+[t=3.15241s, 218836 KB] f = 35, 164868 evaluated, 157277 expanded
+[t=3.35033s, 228476 KB] f = 36, 171789 evaluated, 164868 expanded
+[t=3.52894s, 237316 KB] f = 37, 178204 evaluated, 171789 expanded
+[t=3.68009s, 245456 KB] f = 38, 184051 evaluated, 178204 expanded
+[t=3.80164s, 252948 KB] f = 39, 189178 evaluated, 184051 expanded
+[t=3.89324s, 259260 KB] f = 40, 193572 evaluated, 189178 expanded
+[t=3.96888s, 264752 KB] f = 41, 197303 evaluated, 193572 expanded
+[t=4.0328s, 269440 KB] f = 42, 200359 evaluated, 197303 expanded
+[t=4.08472s, 273316 KB] f = 43, 202778 evaluated, 200359 expanded
+[t=4.12455s, 276268 KB] f = 44, 204707 evaluated, 202778 expanded
+[t=4.15647s, 278688 KB] f = 45, 206186 evaluated, 204707 expanded
+[t=4.1764s, 280420 KB] f = 46, 207152 evaluated, 206186 expanded
+[t=4.19233s, 281636 KB] f = 47, 207643 evaluated, 207152 expanded
+[t=4.19267s, 281900 KB] step_astar::Optimal cost:47
+[t=4.19562s, 281900 KB] step[1]::first_astar::Expanded=207408 state(s).
+[t=4.19573s, 281900 KB] step[1]::first_astar::Reopened=0 state(s).
+[t=4.19574s, 281900 KB] step[1]::first_astar::Evaluated=207833 state(s).
+[t=4.19574s, 281900 KB] step[1]::first_astar::Evaluations:=207833
+[t=4.19575s, 281900 KB] step[1]::first_astar::Generated=1431493 state(s).
+[t=4.19576s, 281900 KB] step[1]::first_astar::Dead ends:=0 state(s).
+[t=4.19576s, 281900 KB] step[1]::first_astar::Expanded until last jump:=207152 state(s).
+[t=4.19577s, 281900 KB] step[1]::first_astar::Reopened until last jump:=0 state(s).
+[t=4.19577s, 281900 KB] step[1]::first_astar::Evaluated until last jump:=207643 state(s).
+[t=4.19578s, 281900 KB] step[1]::first_astar::Generated until last jump:=1430107 state(s).
+[t=4.19579s, 281900 KB] A* search found the optimal path to 207668
+[t=4.19579s, 281900 KB] step[1]::first_astar::stop=4.03771
+[t=4.1958s, 281900 KB] Total first plan time: 4.1958s
+Peak memory: 1296060 KB
+caught signal 24 -- exiting
+Time limit has been reached.
+Remove intermediate file output.sas
+search exit code: 23
+
+Driver aborting after search
+
+--- stderr ---

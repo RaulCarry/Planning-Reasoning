@@ -1,0 +1,225 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /root/dpenv/bin/python3 -m fast_downward.translate /mnt/project-files/kitchen-rush/domain.pddl /mnt/project-files/kitchen-rush/p04.pddl --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.004s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.010s CPU, 0.001s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 64 rules.
+Computing model... [0.000s CPU, 0.008s wall-clock]
+1089 relevant atoms
+1018 auxiliary atoms
+2107 final queue length
+3402 total queue pushes
+Completing instantiation... [0.010s CPU, 0.008s wall-clock]
+Instantiating: [0.020s CPU, 0.019s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.010s CPU, 0.002s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.001s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+16 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.010s CPU, 0.004s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.001s wall-clock]
+Translating task: [0.010s CPU, 0.013s wall-clock]
+336 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+15 propositions removed
+Detecting unreachable propositions: [0.010s CPU, 0.006s wall-clock]
+Reordering and filtering variables...
+35 of 35 variables necessary.
+45 of 59 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.003s wall-clock]
+Translator variables: 35
+Translator derived variables: 0
+Translator facts: 207
+Translator goal facts: 7
+Translator mutex groups: 45
+Translator total mutex groups size: 391
+Translator operators: 792
+Translator axioms: 0
+Translator task size: 6193
+Translator peak memory: 54292 KB
+Writing output... [0.000s CPU, 0.003s wall-clock]
+Done! [0.050s CPU, 0.053s wall-clock]
+translate exit code: 0
+
+INFO     Running preprocessor (release).
+INFO     preprocess stdin: output.sas
+INFO     preprocess time limit: None
+INFO     preprocess memory limit: None
+INFO     preprocess command line string: /root/dpenv/lib/python3.13/site-packages/up_symk/symk/builds/release/bin/preprocess --sas-file output.sas < output.sas
+Building causal graph...
+The causal graph is not acyclic.
+35 variables of 35 necessary
+45 of 45 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Initializing mutex computation...
+Mutex computation initialized with 207 fluents.
+iteration for mutex detection and operator pruning
+Initialize m_index fw
+Initialized mvalues forward: reached=1225, notReached=38446, spurious=3178
+Initialize m_ops fw
+Computing mutexes...
+Mutex computation finished with reached=39415, notReached=256, spurious=3178
+0 operators are spurious because were not triggered
+H^2 mutexes added fw: 256, unreachable: 0
+0 of 792 operators detected as spurious
+iteration for mutex detection and operator pruning
+Initialize m_index bw
+Init values regression
+Initialized mvalues backward: reached=8905, notReached=30510, spurious=3434
+Initialize m_ops bw
+Computing mutexes...
+Mutex computation finished with reached=39415, notReached=0, spurious=3434
+0 operators are spurious because were not triggered
+H^2 mutexes added bw: 0, unreachable: 0
+0 of 792 operators detected as spurious
+Total mutex and disambiguation time: 0.025719 iterations: 2
+Total mutexes found forward: 256
+Total mutexes found backward: 0
+173 of 173 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Change id of initial state
+Remove unreachable facts from variables: 35
+173 of 173 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Updating causal graph and pruning unnecessary facts
+35 variables of 35 of 35 necessary
+The causal graph is not acyclic.
+35 variables of 35 necessary
+173 of 173 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Preprocessor variables: 35
+Preprocessor facts: 207
+Preprocessor derived variables: 0
+Preprocessor operators: 792
+Preprocessor mutex groups: 173
+Preprocessor task size: 6449
+Writing output...
+done
+preprocess exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: output.sas
+INFO     search time limit: 300s
+INFO     search memory limit: None
+INFO     search command line string: /root/dpenv/lib/python3.13/site-packages/up_symk/symk/builds/release/bin/downward --search 'symq_bd(simple=true,plan_selection=top_k(num_plans=infinity,write_plans=false),quality=1.0)' --internal-plan-file plan < output.sas
+[t=0.000000s, 17164 KB] Search code revision: ce3fe9fcc
+[t=0.000000s, 17164 KB] reading input...
+[t=0.004006s, 17492 KB] done reading input!
+[t=0.004006s, 17892 KB] Search Algorithm: Topq Symbolic Bidirectional Uniform Cost Search
+[t=0.004006s, 17892 KB] Building successor generator... done!
+[t=0.004006s, 18024 KB] peak memory difference for successor generator creation: 132 KB
+[t=0.004006s, 18024 KB] time for successor generation creation: 0.000000s
+[t=0.004006s, 18024 KB] Variables: 35
+[t=0.004006s, 18024 KB] FactPairs: 207
+[t=0.004006s, 18024 KB] Bytes per state: 12
+
+[t=0.004006s, 18024 KB] CUDD Init: nodes=16000000 cache=16000000 max_memory=0
+[t=0.004006s, 18024 KB] Variable Ordering: Gamer Ordering
+[t=0.004006s, 18024 KB] Dynamic reordering: False
+
+[t=0.004006s, 18024 KB] TR(time=60000, nodes=100000, ce_type=variable + effect based conjunctive with early quantification)
+[t=0.004006s, 18024 KB] Mutex(time=60000, nodes=100000, type=edeletion)
+[t=0.004006s, 18024 KB] Aux(time=2000, nodes=1000000)
+[t=0.004006s, 18024 KB] Max alloted time (for bd): 60.000000s nodes: 10000000
+[t=0.004006s, 18024 KB] Mult alloted time (for bd): 2.000000 nodes: 2.000000
+
+[t=0.004006s, 18024 KB] Building causal graph... done!
+[t=0.004006s, 18024 KB] Optimizing variable ordering...done! [t=0.131673s]
+[t=0.135680s, 18024 KB] Sym variable order: [6, 9, 13, 14, 10, 12, 21, 18, 33, 34, 30, 32, 26, 25, 27, 0, 17, 2, 15, 16, 1, 20, 22, 23, 19, 24, 29, 28, 31, 11, 7, 5, 4, 8, 3]
+[t=0.135680s, 18024 KB] Initializing Symbolic Variables
+[t=0.135680s, 18024 KB] Num variables: 35 => 74
+[t=0.135680s, 18024 KB] Initialize Symbolic Manager(148, 108108, 16000000, 0)
+[t=0.292480s, 439652 KB] Generating binary variables
+[t=0.293313s, 439652 KB] Symbolic Variables... Done.
+
+[t=0.293313s, 439652 KB] Quality: 1.000000
+[t=0.293313s, 439652 KB] Plan Selector: Top-K
+[t=0.293313s, 439652 KB] Plan files: sas_plan
+
+[t=0.293313s, 439652 KB] Plan Reconstruction: Simple (without loops)
+[t=0.293313s, 439652 KB] Maximal plan cost: 2147483647
+
+[t=0.446230s, 452128 KB] Creating 792 transition relations...Done!
+[t=0.471651s, 454812 KB] Number of auxillary variables: 0
+[t=0.471651s, 454812 KB] Individual transition relations: 792
+[t=0.471651s, 454812 KB] Individual disjunctive transition relations: 792
+[t=0.471651s, 454812 KB] Individual conjunctive transition relations: 0
+[t=0.471651s, 454812 KB] Merging transition relations...
+[t=0.471651s, 454812 KB] Conjunctive merging...
+[t=0.471651s, 455388 KB] Disjunctive merging...
+[t=1.236494s, 550216 KB] Merged transition relations: 3
+[t=1.236494s, 550216 KB] Merged disjunctive transition relations: 3
+[t=1.236494s, 550216 KB] Merged conjunctive transition relations: 0
+[t=1.236494s, 550840 KB] BOUND: 1 < 2147483647 [0/2147483647 plans], total time: 1.236494s
+[t=1.239403s, 550840 KB] BOUND: 2 < 2147483647 [0/2147483647 plans], total time: 1.239403s
+[t=1.320005s, 554296 KB] BOUND: 3 < 2147483647 [0/2147483647 plans], total time: 1.320005s
+[t=1.321688s, 554296 KB] BOUND: 4 < 2147483647 [0/2147483647 plans], total time: 1.321688s
+[t=1.324628s, 554456 KB] BOUND: 5 < 2147483647 [0/2147483647 plans], total time: 1.324628s
+[t=1.331271s, 554776 KB] BOUND: 6 < 2147483647 [0/2147483647 plans], total time: 1.331271s
+[t=1.346798s, 555416 KB] BOUND: 7 < 2147483647 [0/2147483647 plans], total time: 1.346798s
+[t=1.374829s, 556516 KB] BOUND: 8 < 2147483647 [0/2147483647 plans], total time: 1.374829s
+[t=1.424643s, 558276 KB] BOUND: 9 < 2147483647 [0/2147483647 plans], total time: 1.424643s
+[t=1.502567s, 560996 KB] BOUND: 10 < 2147483647 [0/2147483647 plans], total time: 1.502997s
+[t=1.626382s, 565312 KB] BOUND: 11 < 2147483647 [0/2147483647 plans], total time: 1.626382s
+[t=2.210893s, 580348 KB] BOUND: 12 < 2147483647 [0/2147483647 plans], total time: 2.210893s
+[t=2.427100s, 587388 KB] BOUND: 13 < 2147483647 [0/2147483647 plans], total time: 2.427100s
+[t=2.756999s, 597332 KB] BOUND: 14 < 2147483647 [0/2147483647 plans], total time: 2.756999s
+[t=3.297095s, 612912 KB] BOUND: 15 < 2147483647 [0/2147483647 plans], total time: 3.297095s
+[t=4.113872s, 634692 KB] BOUND: 16 < 2147483647 [0/2147483647 plans], total time: 4.113872s
+[t=5.892716s, 680620 KB] BOUND: 17 < 2147483647 [0/2147483647 plans], total time: 5.892716s
+[t=7.498994s, 713220 KB] BOUND: 18 < 2147483647 [0/2147483647 plans], total time: 7.498994s
+[t=9.595782s, 756364 KB] BOUND: 19 < 2147483647 [0/2147483647 plans], total time: 9.595782s
+[t=17.620083s, 861400 KB] BOUND: 20 < 2147483647 [0/2147483647 plans], total time: 17.620083s
+[t=22.196842s, 865592 KB] BOUND: 21 < 2147483647 [0/2147483647 plans], total time: 22.196842s
+[t=28.770470s, 865592 KB] BOUND: 22 < 2147483647 [0/2147483647 plans], total time: 28.770470s
+[t=38.362391s, 867032 KB] BOUND: 23 < 2147483647 [0/2147483647 plans], total time: 38.362391s
+[t=78.926913s, 889740 KB] BOUND: 24 < 2147483647 [0/2147483647 plans], total time: 78.926913s
+[t=92.404952s, 917812 KB] BOUND: 25 < 2147483647 [0/2147483647 plans], total time: 92.404952s
+[t=112.344528s, 967380 KB] BOUND: 26 < 2147483647 [0/2147483647 plans], total time: 112.344528s
+[t=141.437543s, 1017508 KB] BOUND: 27 < 2147483647 [0/2147483647 plans], total time: 141.437543s
+[t=174.419358s, 1071656 KB] BOUND: 28 < 2147483647 [0/2147483647 plans], total time: 174.419358s
+[t=219.813407s, 1213400 KB] BOUND: 29 < 2147483647 [0/2147483647 plans], total time: 219.813407s
+Peak memory: 1363132 KB
+caught signal 24 -- exiting
+Time limit has been reached.
+Remove intermediate file output.sas
+search exit code: 23
+
+Driver aborting after search
+INFO     Planner time: 300.17s
+
+--- stderr ---

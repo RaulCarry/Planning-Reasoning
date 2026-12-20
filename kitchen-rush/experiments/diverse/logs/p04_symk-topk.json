@@ -1,0 +1,9 @@
+{
+ "problem": "p04",
+ "config": "symk-topk",
+ "description": "SymK top-k, k=10 (bidirectional symbolic search)",
+ "time_limit_s": 300,
+ "wall_time_s": 300.82,
+ "reported_plan_count": 0,
+ "plans": []
+}
