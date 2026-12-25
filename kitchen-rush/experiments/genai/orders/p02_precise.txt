@@ -1,0 +1,9 @@
+There are three chefs: Christian, Simone and Akshata. Christian starts at the pass, Simone starts in the pantry, and Akshata starts at the stove. They all have empty hands.
+
+The pantry is next to the prep counter, the prep counter is next to the stove, and the stove is next to the pass. The sink is next to both the prep counter and the stove. You can walk both ways between all of them. Ingredients are prepped at the prep counter, plates are washed at the sink, and finished dishes are served at the pass.
+
+There are two burners, both at the stove, and both are free. There are four plates. Three are clean and at the pass. The fourth is dirty and at the sink.
+
+The order is a risotto, a soup and a pasta. The ingredients for all three are in the pantry. The risotto and the soup need prep first, but the pasta is ready to cook.
+
+At the end, the risotto, the soup and the pasta must all be served.

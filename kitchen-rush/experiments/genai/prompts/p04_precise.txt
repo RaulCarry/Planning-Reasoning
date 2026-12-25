@@ -1,0 +1,110 @@
+Below is a PDDL domain file, followed by a description of a situation in this kitchen. Write the PDDL problem file for this situation, to be used with this domain.
+
+Reply with only the complete problem file, in one code block.
+
+=== DOMAIN ===
+;; Kitchen Rush -- classical PDDL domain (STRIPS + typing)
+;; Planning and Reasoning 2026/27 group project
+;; Chefs fetch ingredients, prep them, cook dishes on a limited number of
+;; burners, plate them and serve them at the pass. A dish occupies its burner
+;; from start-cooking until it is plated, so with few burners the chefs must
+;; plan which dishes go on the stove first and who handles each step.
+
+(define (domain kitchen-rush)
+  (:requirements :strips :typing)
+
+  (:types chef dish burner plate location)
+
+  (:predicates
+    ;; kitchen layout and chefs
+    (chef-at ?c - chef ?l - location)
+    (connected ?from ?to - location)
+    (prep-station ?l - location)
+    (sink ?l - location)
+    (pass ?l - location)
+    (hands-free ?c - chef)
+    (carrying ?c - chef ?d - dish)
+    (carrying-plate ?c - chef ?p - plate)
+    ;; dish life cycle
+    (ingredients-at ?d - dish ?l - location)
+    (needs-prep ?d - dish)
+    (prepped ?d - dish)
+    (on-burner ?d - dish ?b - burner)
+    (on-plate ?d - dish ?p - plate)
+    (served ?d - dish)
+    ;; resources
+    (burner-at ?b - burner ?l - location)
+    (burner-free ?b - burner)
+    (plate-at ?p - plate ?l - location)
+    (clean ?p - plate)
+    (dirty ?p - plate))
+
+  ;; walk to an adjacent area of the kitchen
+  (:action move
+    :parameters (?c - chef ?from ?to - location)
+    :precondition (and (chef-at ?c ?from) (connected ?from ?to))
+    :effect (and (chef-at ?c ?to) (not (chef-at ?c ?from))))
+
+  ;; pick up the ingredients of a dish from where they are stored
+  (:action fetch-ingredients
+    :parameters (?c - chef ?d - dish ?l - location)
+    :precondition (and (chef-at ?c ?l) (ingredients-at ?d ?l) (hands-free ?c))
+    :effect (and (carrying ?c ?d)
+                 (not (ingredients-at ?d ?l)) (not (hands-free ?c))))
+
+  ;; chop / mix the ingredients at a prep station
+  (:action prep
+    :parameters (?c - chef ?d - dish ?l - location)
+    :precondition (and (chef-at ?c ?l) (prep-station ?l)
+                       (carrying ?c ?d) (needs-prep ?d))
+    :effect (and (prepped ?d) (not (needs-prep ?d))))
+
+  ;; put the dish on a free burner; the chef's hands are free again
+  (:action start-cooking
+    :parameters (?c - chef ?d - dish ?b - burner ?l - location)
+    :precondition (and (chef-at ?c ?l) (burner-at ?b ?l) (burner-free ?b)
+                       (carrying ?c ?d) (prepped ?d))
+    :effect (and (on-burner ?d ?b) (hands-free ?c)
+                 (not (carrying ?c ?d)) (not (burner-free ?b))))
+
+  ;; take a clean plate from where it is (shelf at the pass, or the sink)
+  (:action take-plate
+    :parameters (?c - chef ?p - plate ?l - location)
+    :precondition (and (chef-at ?c ?l) (plate-at ?p ?l) (clean ?p) (hands-free ?c))
+    :effect (and (carrying-plate ?c ?p)
+                 (not (plate-at ?p ?l)) (not (hands-free ?c))))
+
+  ;; take the dish off the burner (it is done) onto the plate; frees the burner
+  (:action plate-dish
+    :parameters (?c - chef ?d - dish ?p - plate ?b - burner ?l - location)
+    :precondition (and (chef-at ?c ?l) (burner-at ?b ?l) (on-burner ?d ?b)
+                       (carrying-plate ?c ?p) (clean ?p))
+    :effect (and (on-plate ?d ?p) (burner-free ?b)
+                 (not (on-burner ?d ?b)) (not (clean ?p))))
+
+  ;; hand the plated dish over at the pass
+  (:action serve
+    :parameters (?c - chef ?d - dish ?p - plate ?l - location)
+    :precondition (and (chef-at ?c ?l) (pass ?l)
+                       (carrying-plate ?c ?p) (on-plate ?d ?p))
+    :effect (and (served ?d) (hands-free ?c)
+                 (not (carrying-plate ?c ?p)) (not (on-plate ?d ?p))))
+
+  ;; wash a dirty plate at the sink so it can be used again
+  (:action wash-plate
+    :parameters (?c - chef ?p - plate ?l - location)
+    :precondition (and (chef-at ?c ?l) (sink ?l) (plate-at ?p ?l)
+                       (dirty ?p) (hands-free ?c))
+    :effect (and (clean ?p) (not (dirty ?p))))
+)
+
+=== SITUATION ===
+There are three chefs: Christian, Simone and Akshata. Christian starts at the pass, Simone starts in the pantry, and Akshata starts at stove B. They all have empty hands.
+
+The kitchen has eight areas in two rows. In the top row, the pantry is next to prep area 1, prep area 1 is next to stove A, and stove A is next to the pass. In the bottom row, the fridge is next to prep area 2, prep area 2 is next to stove B, and stove B is next to the sink. The rows are also connected: the pantry is next to the fridge, prep area 1 is next to prep area 2, stove A is next to stove B, and the pass is next to the sink. You can walk both ways between all of them. Ingredients are prepped at both prep areas, plates are washed at the sink, and finished dishes are served at the pass.
+
+There are three burners, and all of them are free. Two are at stove A and one is at stove B. There are seven plates. Four are clean and at the pass. The other three are dirty and at the sink.
+
+The order is a risotto, a soup, a steak, a pasta, a salmon, a curry and an omelette. The ingredients for the risotto, the pasta and the curry are in the pantry. The ingredients for the soup, the steak, the salmon and the omelette are in the fridge. The pasta and the omelette are ready to cook, but the other five need prep first.
+
+At the end, all seven dishes must be served.

@@ -1,0 +1,9 @@
+There are two chefs, Christian and Simone. Christian starts at the pass with empty hands. Simone starts in the pantry with empty hands.
+
+The kitchen has four areas in a line: the pantry is next to the prep counter, the prep counter is next to the stove, and the stove is next to the pass. You can walk both ways between them. Ingredients are prepped at the prep counter, and finished dishes are served at the pass.
+
+There is one burner, at the stove, and it is free. There are two plates, both at the pass, and both are clean.
+
+The order is a pasta and a soup. The ingredients for both are in the pantry. The pasta is ready to cook, but the soup needs prep first.
+
+At the end, both the pasta and the soup must be served.
