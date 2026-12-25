@@ -1,0 +1,9 @@
+There are three chefs: Christian, Simone and Akshata. Christian starts at the pass, Simone starts in the pantry, and Akshata starts at stove B. They all have empty hands.
+
+The kitchen has eight areas in two rows. In the top row, the pantry is next to prep area 1, prep area 1 is next to stove A, and stove A is next to the pass. In the bottom row, the fridge is next to prep area 2, prep area 2 is next to stove B, and stove B is next to the sink. The rows are also connected: the pantry is next to the fridge, prep area 1 is next to prep area 2, stove A is next to stove B, and the pass is next to the sink. You can walk both ways between all of them. Ingredients are prepped at both prep areas, plates are washed at the sink, and finished dishes are served at the pass.
+
+There are three burners, and all of them are free. Two are at stove A and one is at stove B. There are seven plates. Four are clean and at the pass. The other three are dirty and at the sink.
+
+The order is a risotto, a soup, a steak, a pasta, a salmon, a curry and an omelette. The ingredients for the risotto, the pasta and the curry are in the pantry. The ingredients for the soup, the steak, the salmon and the omelette are in the fridge. The pasta and the omelette are ready to cook, but the other five need prep first.
+
+At the end, all seven dishes must be served.
