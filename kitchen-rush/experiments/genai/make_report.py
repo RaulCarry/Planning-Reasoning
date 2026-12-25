@@ -70,7 +70,7 @@ e+=[P("6. What it means",h),L(["<b>The description mattered more than the PDDL.<
 "<b>“It has a plan” is not the same as “it is right”.</b> The planner catches impossible problems. Only a comparison, or a person, catches the wrong kitchen.",
 "<b>LLM plus planner is a good team.</b> The LLM writes the file, the planner finds the impossible ones, and in our four cases the LLM repaired them. A person still has to check the assumptions."])]
 e+=[P("7. Limits",h),L(["Each prompt was run once per LLM. This shows what can go wrong, not how often, and it is not a ranking.",
-"Claude was Claude Sonnet, run as fresh agents told to read only the prompt. ChatGPT and Gemini were used through their web apps (Gemini set to “Auto”), which didn't show the exact model.",
+"Claude was Claude Sonnet, run as fresh agents told to read only the prompt. ChatGPT and Gemini were used through their web apps (Gemini on the Pro plan, set to “Auto”), which didn't show the exact model.",
 "We didn't measure time in a comparable way, so we can't say whether this is faster than writing the files by hand.",
 "We tested problem files only. We didn't ask an LLM to write the domain."])]
 e+=[KeepTogether([P("8. Use of AI",h),P("We used AI tools where needed.")])]
