@@ -1,0 +1,369 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/w/env/bin/python -m fast_downward.translate v/equal/domain.pddl v/equal/p04.pddl --sas-file out/equal_p04_add.sas
+Parsing...
+Parsing: [0.000s CPU, 0.003s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.002s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 79 rules.
+Computing model... [0.010s CPU, 0.011s wall-clock]
+1603 relevant atoms
+1141 auxiliary atoms
+2744 final queue length
+5047 total queue pushes
+Completing instantiation... [0.020s CPU, 0.019s wall-clock]
+Instantiating: [0.030s CPU, 0.033s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.010s CPU, 0.003s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.001s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+16 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.010s CPU, 0.006s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.001s wall-clock]
+Translating task: [0.030s CPU, 0.028s wall-clock]
+336 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+15 propositions removed
+Detecting unreachable propositions: [0.000s CPU, 0.010s wall-clock]
+Reordering and filtering variables...
+35 of 35 variables necessary.
+45 of 59 mutex groups necessary.
+1128 of 1128 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.010s CPU, 0.004s wall-clock]
+Translator variables: 35
+Translator derived variables: 0
+Translator facts: 207
+Translator goal facts: 7
+Translator mutex groups: 45
+Translator total mutex groups size: 391
+Translator operators: 1128
+Translator axioms: 0
+Translator task size: 8545
+Translator peak memory: 56400 KB
+Writing output... [0.000s CPU, 0.005s wall-clock]
+Done! [0.080s CPU, 0.092s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: out/equal_p04_add.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/w/env/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --search 'eager_greedy([add()],preferred=[add()])' --internal-plan-file out/equal_p04_add.plan < out/equal_p04_add.sas
+[t=0.000000s, 10876 KB] Search code revision: 7ea275526
+[t=0.000000s, 10876 KB] reading input...
+[t=0.003981s, 11200 KB] done reading input!
+[t=0.007981s, 11728 KB] Simplifying 2661 unary operators... done! [2661 unary operators]
+[t=0.007981s, 11992 KB] time to simplify: 0.000000s
+[t=0.007981s, 11992 KB] Initializing additive heuristic...
+[t=0.007981s, 11992 KB] Simplifying 2661 unary operators... done! [2661 unary operators]
+[t=0.011981s, 12124 KB] time to simplify: 0.003999s
+[t=0.011981s, 12124 KB] Initializing additive heuristic...
+[t=0.011981s, 12124 KB] Building successor generator... done!
+[t=0.011981s, 12124 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.011981s, 12124 KB] time for successor generation creation: 0.000000s
+[t=0.011981s, 12124 KB] Variables: 35
+[t=0.011981s, 12124 KB] FactPairs: 207
+[t=0.011981s, 12124 KB] Bytes per state: 12
+[t=0.011981s, 12124 KB] Conducting best first search without reopening closed nodes, (real) bound = 2147483647
+[t=0.011981s, 12124 KB] New best heuristic value for add: 137
+[t=0.011981s, 12124 KB] g=0, 1 evaluated, 0 expanded
+[t=0.011981s, 12124 KB] Initial heuristic value for add: 137
+[t=0.011981s, 12124 KB] pruning method: none
+[t=0.011981s, 12124 KB] New best heuristic value for add: 109
+[t=0.011981s, 12124 KB] g=2, 9 evaluated, 1 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 106
+[t=0.011981s, 12124 KB] g=3, 23 evaluated, 2 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 104
+[t=0.011981s, 12124 KB] g=6, 56 evaluated, 6 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 103
+[t=0.011981s, 12124 KB] g=7, 66 evaluated, 7 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 102
+[t=0.011981s, 12124 KB] g=7, 67 evaluated, 7 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 101
+[t=0.011981s, 12124 KB] g=8, 75 evaluated, 8 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 100
+[t=0.011981s, 12124 KB] g=9, 77 evaluated, 8 expanded
+[t=0.011981s, 12124 KB] New best heuristic value for add: 99
+[t=0.011981s, 12124 KB] g=10, 86 evaluated, 9 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 98
+[t=0.015988s, 12124 KB] g=11, 96 evaluated, 10 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 96
+[t=0.015988s, 12124 KB] g=13, 105 evaluated, 11 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 94
+[t=0.015988s, 12124 KB] g=15, 134 evaluated, 14 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 91
+[t=0.015988s, 12124 KB] g=17, 138 evaluated, 15 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 90
+[t=0.015988s, 12124 KB] g=18, 144 evaluated, 16 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 89
+[t=0.015988s, 12124 KB] g=18, 145 evaluated, 16 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 88
+[t=0.015988s, 12124 KB] g=19, 150 evaluated, 17 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 87
+[t=0.015988s, 12124 KB] g=20, 152 evaluated, 17 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 86
+[t=0.015988s, 12124 KB] g=21, 159 evaluated, 18 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 85
+[t=0.015988s, 12124 KB] g=22, 167 evaluated, 19 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 84
+[t=0.015988s, 12124 KB] g=23, 210 evaluated, 24 expanded
+[t=0.015988s, 12124 KB] New best heuristic value for add: 83
+[t=0.015988s, 12124 KB] g=24, 214 evaluated, 25 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 82
+[t=0.019995s, 12124 KB] g=27, 230 evaluated, 27 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 79
+[t=0.019995s, 12124 KB] g=27, 231 evaluated, 27 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 78
+[t=0.019995s, 12124 KB] g=28, 237 evaluated, 28 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 77
+[t=0.019995s, 12124 KB] g=28, 238 evaluated, 28 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 76
+[t=0.019995s, 12124 KB] g=29, 244 evaluated, 29 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 75
+[t=0.019995s, 12124 KB] g=30, 246 evaluated, 29 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 74
+[t=0.019995s, 12124 KB] g=31, 253 evaluated, 30 expanded
+[t=0.019995s, 12124 KB] New best heuristic value for add: 73
+[t=0.019995s, 12124 KB] g=32, 261 evaluated, 31 expanded
+[t=0.031951s, 12124 KB] New best heuristic value for add: 71
+[t=0.031951s, 12124 KB] g=42, 804 evaluated, 120 expanded
+[t=0.031951s, 12124 KB] New best heuristic value for add: 70
+[t=0.031951s, 12124 KB] g=43, 823 evaluated, 121 expanded
+[t=0.039951s, 12260 KB] New best heuristic value for add: 69
+[t=0.039951s, 12260 KB] g=50, 1075 evaluated, 151 expanded
+[t=0.479937s, 13092 KB] New best heuristic value for add: 68
+[t=0.479937s, 13092 KB] g=41, 17033 evaluated, 3836 expanded
+[t=0.479937s, 13092 KB] New best heuristic value for add: 66
+[t=0.479937s, 13092 KB] g=43, 17042 evaluated, 3837 expanded
+[t=0.479937s, 13092 KB] New best heuristic value for add: 64
+[t=0.479937s, 13092 KB] g=48, 17105 evaluated, 3845 expanded
+[t=0.479937s, 13092 KB] New best heuristic value for add: 63
+[t=0.479937s, 13092 KB] g=49, 17111 evaluated, 3846 expanded
+[t=0.479937s, 13092 KB] New best heuristic value for add: 61
+[t=0.479937s, 13092 KB] g=51, 17120 evaluated, 3847 expanded
+[t=0.483954s, 13092 KB] New best heuristic value for add: 59
+[t=0.483954s, 13092 KB] g=57, 17225 evaluated, 3863 expanded
+[t=0.483954s, 13092 KB] New best heuristic value for add: 58
+[t=0.483954s, 13092 KB] g=58, 17232 evaluated, 3864 expanded
+[t=0.483954s, 13092 KB] New best heuristic value for add: 57
+[t=0.483954s, 13092 KB] g=59, 17239 evaluated, 3865 expanded
+[t=0.483954s, 13092 KB] New best heuristic value for add: 55
+[t=0.483954s, 13092 KB] g=61, 17246 evaluated, 3866 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 53
+[t=0.487945s, 13092 KB] g=67, 17383 evaluated, 3887 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 52
+[t=0.487945s, 13092 KB] g=68, 17389 evaluated, 3888 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 51
+[t=0.487945s, 13092 KB] g=69, 17396 evaluated, 3889 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 50
+[t=0.487945s, 13092 KB] g=70, 17404 evaluated, 3890 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 48
+[t=0.487945s, 13092 KB] g=72, 17411 evaluated, 3891 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 46
+[t=0.487945s, 13092 KB] g=75, 17431 evaluated, 3894 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 44
+[t=0.487945s, 13092 KB] g=76, 17439 evaluated, 3895 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 42
+[t=0.487945s, 13092 KB] g=78, 17447 evaluated, 3896 expanded
+[t=0.487945s, 13092 KB] New best heuristic value for add: 41
+[t=0.487945s, 13092 KB] g=79, 17455 evaluated, 3897 expanded
+[t=0.487945s, 13224 KB] New best heuristic value for add: 40
+[t=0.487945s, 13224 KB] g=79, 17459 evaluated, 3897 expanded
+[t=0.487945s, 13224 KB] New best heuristic value for add: 39
+[t=0.487945s, 13224 KB] g=80, 17463 evaluated, 3898 expanded
+[t=0.487945s, 13224 KB] New best heuristic value for add: 37
+[t=0.487945s, 13224 KB] g=83, 17491 evaluated, 3901 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 35
+[t=0.491943s, 13224 KB] g=84, 17499 evaluated, 3902 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 33
+[t=0.491943s, 13224 KB] g=86, 17508 evaluated, 3903 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 32
+[t=0.491943s, 13224 KB] g=87, 17517 evaluated, 3904 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 31
+[t=0.491943s, 13224 KB] g=90, 17534 evaluated, 3906 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 30
+[t=0.491943s, 13224 KB] g=92, 17542 evaluated, 3907 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 29
+[t=0.491943s, 13224 KB] g=93, 17547 evaluated, 3908 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 27
+[t=0.491943s, 13224 KB] g=97, 17571 evaluated, 3911 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 26
+[t=0.491943s, 13224 KB] g=98, 17581 evaluated, 3912 expanded
+[t=0.491943s, 13224 KB] New best heuristic value for add: 25
+[t=0.491943s, 13224 KB] g=99, 17591 evaluated, 3913 expanded
+[t=0.495946s, 13224 KB] New best heuristic value for add: 23
+[t=0.495946s, 13224 KB] g=107, 17806 evaluated, 3940 expanded
+[t=0.495946s, 13224 KB] New best heuristic value for add: 21
+[t=0.495946s, 13224 KB] g=106, 17810 evaluated, 3940 expanded
+[t=0.495946s, 13224 KB] New best heuristic value for add: 19
+[t=0.495946s, 13224 KB] g=108, 17815 evaluated, 3941 expanded
+[t=0.495946s, 13224 KB] New best heuristic value for add: 18
+[t=0.495946s, 13224 KB] g=109, 17823 evaluated, 3942 expanded
+[t=0.495946s, 13224 KB] New best heuristic value for add: 16
+[t=0.495946s, 13224 KB] g=111, 17831 evaluated, 3943 expanded
+[t=0.503950s, 13224 KB] New best heuristic value for add: 14
+[t=0.503950s, 13224 KB] g=119, 18401 evaluated, 4053 expanded
+[t=0.503950s, 13224 KB] New best heuristic value for add: 13
+[t=0.503950s, 13224 KB] g=120, 18410 evaluated, 4054 expanded
+[t=0.503950s, 13224 KB] New best heuristic value for add: 11
+[t=0.503950s, 13224 KB] g=122, 18418 evaluated, 4055 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 9
+[t=0.507944s, 13224 KB] g=129, 18541 evaluated, 4080 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 8
+[t=0.507944s, 13224 KB] g=130, 18545 evaluated, 4081 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 6
+[t=0.507944s, 13224 KB] g=132, 18554 evaluated, 4082 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 4
+[t=0.507944s, 13224 KB] g=135, 18583 evaluated, 4087 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 3
+[t=0.507944s, 13224 KB] g=136, 18590 evaluated, 4088 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 2
+[t=0.507944s, 13224 KB] g=137, 18597 evaluated, 4089 expanded
+[t=0.507944s, 13224 KB] New best heuristic value for add: 0
+[t=0.507944s, 13224 KB] g=139, 18604 evaluated, 4090 expanded
+[t=0.507944s, 13224 KB] Solution found!
+[t=0.507944s, 13224 KB] Actual search time: 0.495964s
+take-plate christian plate4 pass (2)
+move akshata stove-b prep2 (1)
+move akshata prep2 fridge (1)
+fetch-ingredients akshata salmon fridge (2)
+move akshata fridge prep2 (1)
+prep akshata salmon prep2 (2)
+move akshata prep2 prep1 (1)
+move akshata prep1 stove-a (1)
+start-cooking akshata salmon burner1 stove-a (2)
+move simone pantry fridge (1)
+move akshata stove-a prep1 (1)
+fetch-ingredients simone soup fridge (2)
+move simone fridge prep2 (1)
+prep simone soup prep2 (2)
+move simone prep2 stove-b (1)
+start-cooking simone soup burner3 stove-b (2)
+move simone stove-b prep2 (1)
+move simone prep2 fridge (1)
+fetch-ingredients simone steak fridge (2)
+move simone fridge prep2 (1)
+prep simone steak prep2 (2)
+move simone prep2 stove-b (1)
+move simone stove-b stove-a (1)
+move christian pass stove-a (1)
+start-cooking simone steak burner2 stove-a (2)
+move simone stove-a pass (1)
+take-plate simone plate3 pass (2)
+plate-dish christian salmon plate4 burner1 stove-a (2)
+move christian stove-a pass (1)
+serve christian salmon plate4 pass (2)
+take-plate christian plate2 pass (2)
+move christian pass stove-a (1)
+plate-dish christian steak plate2 burner2 stove-a (2)
+move christian stove-a pass (1)
+serve christian steak plate2 pass (2)
+move simone pass stove-a (1)
+take-plate christian plate1 pass (2)
+move simone stove-a stove-b (1)
+plate-dish simone soup plate3 burner3 stove-b (2)
+move simone stove-b stove-a (1)
+move simone stove-a pass (1)
+serve simone soup plate3 pass (2)
+move simone pass stove-a (1)
+move akshata prep1 prep2 (1)
+move simone stove-a prep1 (1)
+move akshata prep2 fridge (1)
+fetch-ingredients akshata omelette fridge (2)
+move akshata fridge prep2 (1)
+move akshata prep2 prep1 (1)
+move akshata prep1 stove-a (1)
+start-cooking akshata omelette burner1 stove-a (2)
+move simone prep1 pantry (1)
+fetch-ingredients simone curry pantry (2)
+move simone pantry prep1 (1)
+prep simone curry prep1 (2)
+move akshata stove-a prep1 (1)
+move simone prep1 stove-a (1)
+move akshata prep1 pantry (1)
+fetch-ingredients akshata risotto pantry (2)
+move akshata pantry prep1 (1)
+prep akshata risotto prep1 (2)
+move akshata prep1 stove-a (1)
+start-cooking simone curry burner2 stove-a (2)
+move akshata stove-a stove-b (1)
+start-cooking akshata risotto burner3 stove-b (2)
+move christian pass stove-a (1)
+move simone stove-a prep1 (1)
+move simone prep1 pantry (1)
+fetch-ingredients simone pasta pantry (2)
+move simone pantry prep1 (1)
+move simone prep1 stove-a (1)
+move akshata stove-b sink (1)
+wash-plate akshata plate7 sink (1)
+take-plate akshata plate7 sink (2)
+plate-dish christian omelette plate1 burner1 stove-a (2)
+move akshata sink pass (1)
+start-cooking simone pasta burner1 stove-a (2)
+move christian stove-a pass (1)
+serve christian omelette plate1 pass (2)
+move akshata pass stove-a (1)
+move christian pass sink (1)
+wash-plate christian plate6 sink (1)
+plate-dish akshata pasta plate7 burner1 stove-a (2)
+take-plate christian plate6 sink (2)
+move christian sink pass (1)
+move akshata stove-a pass (1)
+serve akshata pasta plate7 pass (2)
+move christian pass stove-a (1)
+move akshata pass sink (1)
+plate-dish christian curry plate6 burner2 stove-a (2)
+wash-plate akshata plate5 sink (1)
+take-plate akshata plate5 sink (2)
+move christian stove-a pass (1)
+serve christian curry plate6 pass (2)
+move akshata sink stove-b (1)
+plate-dish akshata risotto plate5 burner3 stove-b (2)
+move akshata stove-b stove-a (1)
+move akshata stove-a pass (1)
+serve akshata risotto plate5 pass (2)
+[t=0.507944s, 13224 KB] Plan length: 99 step(s).
+[t=0.507944s, 13224 KB] Plan cost: 139
+[t=0.507944s, 13224 KB] Expanded 4091 state(s).
+[t=0.507944s, 13224 KB] Reopened 0 state(s).
+[t=0.507944s, 13224 KB] Evaluated 18604 state(s).
+[t=0.507944s, 13224 KB] Evaluations: 22694
+[t=0.507944s, 13224 KB] Generated 39046 state(s).
+[t=0.507944s, 13224 KB] Dead ends: 0 state(s).
+[t=0.507944s, 13224 KB] Number of registered states: 18604
+[t=0.507944s, 13224 KB] Int hash set load factor: 18604/32768 = 0.567749
+[t=0.507944s, 13224 KB] Int hash set resizes: 15
+[t=0.507944s, 13224 KB] Search time: 0.495964s
+[t=0.507944s, 13224 KB] Total time: 0.507944s
+Solution found.
+Peak memory: 13224 KB
+search exit code: 0
+
+INFO     Planner time: 0.71s

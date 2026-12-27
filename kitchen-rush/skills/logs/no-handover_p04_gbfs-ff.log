@@ -1,0 +1,317 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/w/env/bin/python -m fast_downward.translate v/costs/domain.pddl v/costs/p04.pddl --sas-file out/costs_p04_ff.sas
+Parsing...
+Parsing: [0.000s CPU, 0.004s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.002s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 70 rules.
+Computing model... [0.010s CPU, 0.010s wall-clock]
+1099 relevant atoms
+877 auxiliary atoms
+1976 final queue length
+3271 total queue pushes
+Completing instantiation... [0.010s CPU, 0.012s wall-clock]
+Instantiating: [0.030s CPU, 0.026s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.004s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.002s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+16 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.007s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.010s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.001s wall-clock]
+Translating task: [0.010s CPU, 0.018s wall-clock]
+336 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+15 propositions removed
+Detecting unreachable propositions: [0.010s CPU, 0.008s wall-clock]
+Reordering and filtering variables...
+35 of 35 variables necessary.
+45 of 59 mutex groups necessary.
+792 of 792 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.010s CPU, 0.003s wall-clock]
+Translator variables: 35
+Translator derived variables: 0
+Translator facts: 207
+Translator goal facts: 7
+Translator mutex groups: 45
+Translator total mutex groups size: 391
+Translator operators: 792
+Translator axioms: 0
+Translator task size: 6193
+Translator peak memory: 54352 KB
+Writing output... [0.000s CPU, 0.004s wall-clock]
+Done! [0.070s CPU, 0.073s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: out/costs_p04_ff.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/w/env/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --search 'lazy_greedy([ff()],preferred=[ff()])' --internal-plan-file out/costs_p04_ff.plan < out/costs_p04_ff.sas
+[t=0.002812s, 10876 KB] Search code revision: 7ea275526
+[t=0.002812s, 10876 KB] reading input...
+[t=0.002812s, 11168 KB] done reading input!
+[t=0.006813s, 11572 KB] Simplifying 1989 unary operators... done! [1989 unary operators]
+[t=0.006813s, 11704 KB] time to simplify: 0.000000s
+[t=0.006813s, 11704 KB] Initializing additive heuristic...
+[t=0.006813s, 11704 KB] Initializing FF heuristic...
+[t=0.006813s, 11868 KB] Simplifying 1989 unary operators... done! [1989 unary operators]
+[t=0.006813s, 11868 KB] time to simplify: 0.004009s
+[t=0.010822s, 11868 KB] Initializing additive heuristic...
+[t=0.010822s, 11868 KB] Initializing FF heuristic...
+[t=0.010822s, 11868 KB] Building successor generator... done!
+[t=0.010822s, 11868 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.010822s, 11868 KB] time for successor generation creation: 0.000000s
+[t=0.010822s, 11868 KB] Variables: 35
+[t=0.010822s, 11868 KB] FactPairs: 207
+[t=0.010822s, 11868 KB] Bytes per state: 12
+[t=0.010822s, 11868 KB] Conducting lazy best first search, (real) bound = 2147483647
+[t=0.010822s, 11868 KB] New best heuristic value for ff: 53
+[t=0.010822s, 11868 KB] g=0, 1 evaluated, 0 expanded
+[t=0.010822s, 11868 KB] Initial heuristic value for ff: 53
+[t=0.010822s, 11868 KB] Initial heuristic value for ff: 53
+[t=0.010822s, 11868 KB] New best heuristic value for ff: 52
+[t=0.010822s, 11868 KB] g=1, 8 evaluated, 7 expanded
+[t=0.010822s, 11868 KB] New best heuristic value for ff: 51
+[t=0.010822s, 11868 KB] g=3, 20 evaluated, 19 expanded
+[t=0.018810s, 12000 KB] New best heuristic value for ff: 48
+[t=0.018810s, 12000 KB] g=15, 254 evaluated, 253 expanded
+[t=0.018810s, 12000 KB] New best heuristic value for ff: 47
+[t=0.018810s, 12000 KB] g=17, 260 evaluated, 259 expanded
+[t=0.018810s, 12000 KB] New best heuristic value for ff: 46
+[t=0.018810s, 12000 KB] g=21, 268 evaluated, 267 expanded
+[t=0.018810s, 12000 KB] New best heuristic value for ff: 45
+[t=0.022827s, 12000 KB] g=22, 271 evaluated, 270 expanded
+[t=0.026783s, 12000 KB] New best heuristic value for ff: 44
+[t=0.026783s, 12000 KB] g=30, 427 evaluated, 426 expanded
+[t=0.026783s, 12000 KB] New best heuristic value for ff: 43
+[t=0.026783s, 12000 KB] g=31, 433 evaluated, 432 expanded
+[t=0.026783s, 12000 KB] New best heuristic value for ff: 42
+[t=0.026783s, 12000 KB] g=32, 439 evaluated, 438 expanded
+[t=0.026783s, 12000 KB] New best heuristic value for ff: 41
+[t=0.026783s, 12000 KB] g=33, 445 evaluated, 444 expanded
+[t=0.030782s, 12000 KB] New best heuristic value for ff: 40
+[t=0.030782s, 12000 KB] g=40, 489 evaluated, 488 expanded
+[t=0.030782s, 12000 KB] New best heuristic value for ff: 39
+[t=0.030782s, 12000 KB] g=41, 495 evaluated, 494 expanded
+[t=0.034534s, 12000 KB] New best heuristic value for ff: 36
+[t=0.034534s, 12000 KB] g=51, 658 evaluated, 657 expanded
+[t=0.034534s, 12000 KB] New best heuristic value for ff: 35
+[t=0.034534s, 12000 KB] g=52, 664 evaluated, 663 expanded
+[t=0.034534s, 12000 KB] New best heuristic value for ff: 34
+[t=0.038532s, 12000 KB] g=53, 670 evaluated, 669 expanded
+[t=0.038770s, 12000 KB] New best heuristic value for ff: 33
+[t=0.038770s, 12000 KB] g=60, 707 evaluated, 706 expanded
+[t=0.038770s, 12000 KB] New best heuristic value for ff: 32
+[t=0.038770s, 12000 KB] g=61, 712 evaluated, 711 expanded
+[t=0.042499s, 12000 KB] New best heuristic value for ff: 31
+[t=0.042499s, 12000 KB] g=68, 826 evaluated, 825 expanded
+[t=0.042499s, 12000 KB] New best heuristic value for ff: 28
+[t=0.042499s, 12000 KB] g=71, 832 evaluated, 831 expanded
+[t=0.042499s, 12000 KB] New best heuristic value for ff: 27
+[t=0.042499s, 12000 KB] g=72, 837 evaluated, 836 expanded
+[t=0.042499s, 12000 KB] New best heuristic value for ff: 26
+[t=0.042499s, 12000 KB] g=73, 842 evaluated, 841 expanded
+[t=0.042499s, 12136 KB] New best heuristic value for ff: 24
+[t=0.042499s, 12136 KB] g=84, 902 evaluated, 901 expanded
+[t=0.042499s, 12136 KB] New best heuristic value for ff: 21
+[t=0.042499s, 12136 KB] g=85, 903 evaluated, 902 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 20
+[t=0.046500s, 12136 KB] g=89, 923 evaluated, 922 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 19
+[t=0.046500s, 12136 KB] g=90, 924 evaluated, 923 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 17
+[t=0.046500s, 12136 KB] g=93, 925 evaluated, 924 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 16
+[t=0.046500s, 12136 KB] g=94, 928 evaluated, 927 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 15
+[t=0.046500s, 12136 KB] g=97, 937 evaluated, 936 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 14
+[t=0.046500s, 12136 KB] g=98, 938 evaluated, 937 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 13
+[t=0.046500s, 12136 KB] g=99, 939 evaluated, 938 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 12
+[t=0.046500s, 12136 KB] g=100, 975 evaluated, 974 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 11
+[t=0.046500s, 12136 KB] g=101, 976 evaluated, 975 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 10
+[t=0.046500s, 12136 KB] g=110, 1007 evaluated, 1006 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 9
+[t=0.046500s, 12136 KB] g=112, 1011 evaluated, 1010 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 8
+[t=0.046500s, 12136 KB] g=113, 1012 evaluated, 1011 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 7
+[t=0.046500s, 12136 KB] g=120, 1056 evaluated, 1055 expanded
+[t=0.046500s, 12136 KB] New best heuristic value for ff: 5
+[t=0.050495s, 12136 KB] g=123, 1061 evaluated, 1060 expanded
+[t=0.050495s, 12136 KB] New best heuristic value for ff: 3
+[t=0.050495s, 12136 KB] g=131, 1074 evaluated, 1073 expanded
+[t=0.050495s, 12136 KB] New best heuristic value for ff: 2
+[t=0.050495s, 12136 KB] g=133, 1076 evaluated, 1075 expanded
+[t=0.050495s, 12136 KB] New best heuristic value for ff: 1
+[t=0.050495s, 12136 KB] g=134, 1077 evaluated, 1076 expanded
+[t=0.050495s, 12136 KB] Solution found!
+[t=0.050495s, 12136 KB] Actual search time: 0.039673s
+move christian pass sink (1)
+move akshata stove-b stove-a (1)
+move akshata stove-a pass (1)
+take-plate akshata plate4 pass (1)
+move simone pantry fridge (1)
+fetch-ingredients simone salmon fridge (1)
+move simone fridge prep2 (1)
+prep simone salmon prep2 (1)
+move simone prep2 fridge (1)
+move christian sink stove-b (1)
+move simone fridge prep2 (1)
+move simone prep2 stove-b (1)
+start-cooking simone salmon burner3 stove-b (3)
+move akshata pass stove-a (1)
+move akshata stove-a stove-b (1)
+plate-dish akshata salmon plate4 burner3 stove-b (1)
+move akshata stove-b stove-a (1)
+move akshata stove-a pass (1)
+serve akshata salmon plate4 pass (1)
+take-plate akshata plate3 pass (1)
+move simone stove-b prep2 (1)
+move simone prep2 fridge (1)
+move simone fridge pantry (1)
+move christian stove-b prep2 (1)
+move christian prep2 fridge (1)
+fetch-ingredients christian omelette fridge (3)
+move christian fridge prep2 (1)
+move christian prep2 stove-b (1)
+start-cooking christian omelette burner3 stove-b (1)
+move akshata pass stove-a (1)
+move simone pantry fridge (1)
+move akshata stove-a stove-b (1)
+plate-dish akshata omelette plate3 burner3 stove-b (1)
+move akshata stove-b stove-a (1)
+move akshata stove-a pass (1)
+serve akshata omelette plate3 pass (1)
+take-plate akshata plate2 pass (1)
+move simone fridge pantry (1)
+move christian stove-b prep2 (1)
+move christian prep2 fridge (1)
+fetch-ingredients christian soup fridge (3)
+move christian fridge prep2 (1)
+prep christian soup prep2 (3)
+move christian prep2 stove-b (1)
+start-cooking christian soup burner3 stove-b (1)
+move akshata pass stove-a (1)
+move simone pantry fridge (1)
+move akshata stove-a stove-b (1)
+plate-dish akshata soup plate2 burner3 stove-b (1)
+move akshata stove-b stove-a (1)
+move akshata stove-a pass (1)
+serve akshata soup plate2 pass (1)
+take-plate akshata plate1 pass (1)
+move simone fridge pantry (1)
+move christian stove-b prep2 (1)
+move christian prep2 fridge (1)
+fetch-ingredients christian steak fridge (3)
+move christian fridge prep2 (1)
+prep christian steak prep2 (3)
+move christian prep2 stove-b (1)
+start-cooking christian steak burner3 stove-b (1)
+move akshata pass stove-a (1)
+move akshata stove-a stove-b (1)
+fetch-ingredients simone curry pantry (1)
+move christian stove-b prep2 (1)
+move simone pantry prep1 (1)
+move christian prep2 prep1 (1)
+prep simone curry prep1 (1)
+move simone prep1 stove-a (1)
+start-cooking simone curry burner2 stove-a (3)
+move simone stove-a prep1 (1)
+move simone prep1 pantry (1)
+fetch-ingredients simone risotto pantry (1)
+move simone pantry prep1 (1)
+prep simone risotto prep1 (1)
+move simone prep1 stove-a (1)
+start-cooking simone risotto burner1 stove-a (3)
+move simone stove-a stove-b (1)
+move akshata stove-b stove-a (1)
+move christian prep1 pantry (1)
+fetch-ingredients christian pasta pantry (3)
+move christian pantry prep1 (1)
+move christian prep1 stove-a (1)
+move akshata stove-a stove-b (1)
+move christian stove-a stove-b (1)
+plate-dish akshata steak plate1 burner3 stove-b (1)
+start-cooking christian pasta burner3 stove-b (1)
+move akshata stove-b sink (1)
+move akshata sink pass (1)
+serve akshata steak plate1 pass (1)
+move akshata pass sink (1)
+wash-plate akshata plate7 sink (1)
+take-plate akshata plate7 sink (1)
+move akshata sink pass (1)
+move akshata pass stove-a (1)
+move akshata stove-a stove-b (1)
+plate-dish akshata pasta plate7 burner3 stove-b (1)
+move akshata stove-b sink (1)
+move simone stove-b sink (1)
+wash-plate simone plate5 sink (1)
+move akshata sink pass (1)
+serve akshata pasta plate7 pass (1)
+move akshata pass sink (1)
+take-plate akshata plate5 sink (1)
+move akshata sink pass (1)
+move akshata pass stove-a (1)
+plate-dish akshata curry plate5 burner2 stove-a (1)
+wash-plate simone plate6 sink (1)
+move akshata stove-a pass (1)
+serve akshata curry plate5 pass (1)
+move akshata pass sink (1)
+take-plate akshata plate6 sink (1)
+move akshata sink pass (1)
+move akshata pass stove-a (1)
+plate-dish akshata risotto plate6 burner1 stove-a (1)
+move akshata stove-a pass (1)
+serve akshata risotto plate6 pass (1)
+[t=0.050495s, 12136 KB] Plan length: 117 step(s).
+[t=0.050495s, 12136 KB] Plan cost: 135
+[t=0.050495s, 12136 KB] Expanded 1077 state(s).
+[t=0.050495s, 12136 KB] Reopened 0 state(s).
+[t=0.050495s, 12136 KB] Evaluated 1078 state(s).
+[t=0.050495s, 12136 KB] Evaluations: 2155
+[t=0.050495s, 12136 KB] Generated 10119 state(s).
+[t=0.050495s, 12136 KB] Dead ends: 0 state(s).
+[t=0.050495s, 12136 KB] Number of registered states: 1078
+[t=0.050495s, 12136 KB] Int hash set load factor: 1078/2048 = 0.526367
+[t=0.050495s, 12136 KB] Int hash set resizes: 11
+[t=0.050495s, 12136 KB] Search time: 0.039673s
+[t=0.050495s, 12136 KB] Total time: 0.050495s
+Solution found.
+Peak memory: 12136 KB
+search exit code: 0
+
+INFO     Planner time: 0.21s

@@ -1,0 +1,124 @@
+INFO     planner time limit: None
+INFO     planner memory limit: None
+
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: None
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/w/env/bin/python -m fast_downward.translate v/equal/domain.pddl v/equal/p04.pddl --sas-file out/equal_p04_hmax.sas
+Parsing...
+Parsing: [0.000s CPU, 0.002s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.000s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.002s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 79 rules.
+Computing model... [0.020s CPU, 0.013s wall-clock]
+1603 relevant atoms
+1141 auxiliary atoms
+2744 final queue length
+5047 total queue pushes
+Completing instantiation... [0.020s CPU, 0.019s wall-clock]
+Instantiating: [0.040s CPU, 0.036s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.003s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.001s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+16 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.006s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Processing axioms: [0.000s CPU, 0.001s wall-clock]
+Translating task: [0.030s CPU, 0.028s wall-clock]
+336 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+15 propositions removed
+Detecting unreachable propositions: [0.010s CPU, 0.010s wall-clock]
+Reordering and filtering variables...
+35 of 35 variables necessary.
+45 of 59 mutex groups necessary.
+1128 of 1128 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.010s CPU, 0.005s wall-clock]
+Translator variables: 35
+Translator derived variables: 0
+Translator facts: 207
+Translator goal facts: 7
+Translator mutex groups: 45
+Translator total mutex groups size: 391
+Translator operators: 1128
+Translator axioms: 0
+Translator task size: 8545
+Translator peak memory: 56400 KB
+Writing output... [0.000s CPU, 0.006s wall-clock]
+Done! [0.090s CPU, 0.096s wall-clock]
+translate exit code: 0
+
+INFO     Running search (release).
+INFO     search stdin: out/equal_p04_hmax.sas
+INFO     search time limit: 300s
+INFO     search memory limit: 3072 MB
+INFO     search command line string: /tmp/w/env/lib/python3.13/site-packages/up_fast_downward/downward/builds/release/bin/downward --search 'astar(hmax())' --internal-plan-file out/equal_p04_hmax.plan < out/equal_p04_hmax.sas
+[t=0.000000s, 10876 KB] Search code revision: 7ea275526
+[t=0.000000s, 10876 KB] reading input...
+[t=0.003984s, 11200 KB] done reading input!
+[t=0.003984s, 11772 KB] Simplifying 2661 unary operators... done! [2661 unary operators]
+[t=0.007994s, 11904 KB] time to simplify: 0.004010s
+[t=0.007994s, 11904 KB] Initializing HSP max heuristic...
+[t=0.007994s, 11904 KB] Building successor generator... done!
+[t=0.007994s, 11904 KB] peak memory difference for successor generator creation: 0 KB
+[t=0.007994s, 11904 KB] time for successor generation creation: 0.000000s
+[t=0.007994s, 11904 KB] Variables: 35
+[t=0.007994s, 11904 KB] FactPairs: 207
+[t=0.007994s, 11904 KB] Bytes per state: 12
+[t=0.007994s, 11904 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.007994s, 11904 KB] New best heuristic value for hmax: 11
+[t=0.007994s, 11904 KB] g=0, 1 evaluated, 0 expanded
+[t=0.007994s, 11904 KB] f = 11, 1 evaluated, 0 expanded
+[t=0.007994s, 11904 KB] Initial heuristic value for hmax: 11
+[t=0.007994s, 11904 KB] pruning method: none
+[t=0.007994s, 11904 KB] f = 12, 15 evaluated, 1 expanded
+[t=0.007994s, 11904 KB] New best heuristic value for hmax: 10
+[t=0.007994s, 11904 KB] g=2, 57 evaluated, 5 expanded
+[t=0.011987s, 11904 KB] f = 13, 94 evaluated, 8 expanded
+[t=0.015487s, 11904 KB] f = 14, 335 evaluated, 37 expanded
+[t=0.031468s, 11904 KB] f = 15, 1112 evaluated, 139 expanded
+[t=0.075467s, 12052 KB] f = 16, 3007 evaluated, 432 expanded
+[t=0.165899s, 12188 KB] f = 17, 7191 evaluated, 1148 expanded
+[t=0.377894s, 12716 KB] f = 18, 16210 evaluated, 2933 expanded
+[t=0.777655s, 13640 KB] f = 19, 34697 evaluated, 7093 expanded
+[t=1.579209s, 15468 KB] f = 20, 71250 evaluated, 16010 expanded
+[t=3.082228s, 18876 KB] f = 21, 137589 evaluated, 33797 expanded
+[t=5.565798s, 26084 KB] f = 22, 251275 evaluated, 67548 expanded
+[t=9.683815s, 31104 KB] f = 23, 440440 evaluated, 128671 expanded
+[t=16.328286s, 45468 KB] f = 24, 741481 evaluated, 233483 expanded
+[t=26.708643s, 69524 KB] f = 25, 1205315 evaluated, 404694 expanded
+[t=43.003223s, 120272 KB] f = 26, 1896390 evaluated, 673590 expanded
+[t=65.585598s, 143604 KB] f = 27, 2907460 evaluated, 1086745 expanded
+[t=100.079695s, 229588 KB] f = 28, 4368275 evaluated, 1713803 expanded
+[t=148.831503s, 295164 KB] f = 29, 6434580 evaluated, 2639812 expanded
+[t=220.925887s, 457816 KB] f = 30, 9320003 evaluated, 3978372 expanded
+Peak memory: 574924 KB
+caught signal 24 -- exiting
+Time limit has been reached.
+search exit code: 23
+
+Driver aborting after search
+INFO     Planner time: 300.13s

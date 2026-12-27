@@ -101,6 +101,21 @@ LLM-written problems with our hand-written p01–p04: syntax errors, missing fac
 get a valid file. Optionally also ask the LLM to write the domain from the
 textual description above and compare it to ours.
 
+## Extra: chef personalities
+
+The same kitchen, but each chef is good at one thing: Christian is the stove master,
+Simone the prep expert and Akshata the plating artist. Work in their speciality costs 1,
+other skilled work costs 3. A new `hand-over` action lets chefs pass dishes to each other.
+Model, plans and full tables: [`kitchen-rush/skills/results_skills.md`](kitchen-rush/skills/results_skills.md).
+
+- The kitchen becomes an assembly line: in the optimal p02 and p03 plans every skilled
+  action is done by its specialist.
+- The cheapest plan is not the shortest: p03 takes 52 steps instead of 47, because the
+  hand-overs pay off.
+- Compared with equally skilled chefs, A* expands 9–53% fewer states on p02 and p03, but K*
+  expands about 4 times more, because it can no longer prune interchangeable chefs.
+- p04 is still not solved optimally (best plan found: cost 119, with GBFS + h^FF).
+
 ## Running
 
 ```

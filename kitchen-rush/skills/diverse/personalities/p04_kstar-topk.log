@@ -1,0 +1,134 @@
+INFO     Running translator.
+INFO     translator stdin: None
+INFO     translator time limit: 299s
+INFO     translator memory limit: None
+INFO     translator command line string: /tmp/w/env/bin/python /tmp/w/env/lib/python3.13/site-packages/kstar_planner/builds/release/bin/translate/translate.py /tmp/w/v/team/domain.pddl /tmp/w/v/team/p04.pddl --sas-file output.sas
+Parsing...
+Parsing: [0.000s CPU, 0.002s wall-clock]
+Normalizing task... [0.000s CPU, 0.000s wall-clock]
+Instantiating...
+Generating Datalog program... [0.010s CPU, 0.000s wall-clock]
+Normalizing Datalog program...
+Normalizing Datalog program: [0.000s CPU, 0.002s wall-clock]
+Preparing model... [0.000s CPU, 0.001s wall-clock]
+Generated 73 rules.
+Computing model... [0.010s CPU, 0.012s wall-clock]
+1593 relevant atoms
+1282 auxiliary atoms
+2875 final queue length
+5178 total queue pushes
+Completing instantiation... [0.020s CPU, 0.019s wall-clock]
+Instantiating: [0.040s CPU, 0.035s wall-clock]
+Computing fact groups...
+Finding invariants...
+35 initial candidates
+Finding invariants: [0.000s CPU, 0.003s wall-clock]
+Checking invariant weight... [0.000s CPU, 0.000s wall-clock]
+Instantiating groups... [0.000s CPU, 0.001s wall-clock]
+Collecting mutex groups... [0.000s CPU, 0.000s wall-clock]
+Choosing groups...
+10 uncovered facts
+Choosing groups: [0.000s CPU, 0.000s wall-clock]
+Building translation key... [0.000s CPU, 0.000s wall-clock]
+Computing fact groups: [0.000s CPU, 0.007s wall-clock]
+Building STRIPS to SAS dictionary... [0.000s CPU, 0.000s wall-clock]
+Building dictionary for full mutex groups... [0.000s CPU, 0.000s wall-clock]
+Building mutex information...
+Building mutex information: [0.000s CPU, 0.000s wall-clock]
+Translating task...
+Processing axioms...
+Simplifying axioms... [0.000s CPU, 0.000s wall-clock]
+Translator axioms removed by simplifying: 0
+Computing negative axioms... [0.000s CPU, 0.000s wall-clock]
+Processing axioms: [0.000s CPU, 0.001s wall-clock]
+Translating task: [0.030s CPU, 0.023s wall-clock]
+84 effect conditions simplified
+0 implied preconditions added
+Detecting unreachable propositions...
+0 operators removed
+0 axioms removed
+21 propositions removed
+Detecting unreachable propositions: [0.020s CPU, 0.014s wall-clock]
+Reordering and filtering variables...
+35 of 35 variables necessary.
+45 of 59 mutex groups necessary.
+1128 of 1128 operators necessary.
+0 of 0 axiom rules necessary.
+Reordering and filtering variables: [0.000s CPU, 0.004s wall-clock]
+Translator variables: 35
+Translator derived variables: 0
+Translator facts: 207
+Translator goal facts: 7
+Translator mutex groups: 45
+Translator total mutex groups size: 391
+Translator operators: 1128
+Translator axioms: 0
+Translator task size: 8545
+Translator peak memory: 56072 KB
+Writing output... [0.010s CPU, 0.005s wall-clock]
+Done! [0.100s CPU, 0.093s wall-clock]
+translate exit code: 0
+
+INFO     Running search (/tmp/w/env/lib/python3.13/site-packages/kstar_planner/builds/release/bin).
+INFO     search stdin: output.sas
+INFO     search time limit: 299s
+INFO     search memory limit: None
+INFO     search command line string: /tmp/w/env/lib/python3.13/site-packages/kstar_planner/builds/release/bin/downward --symmetries 'sym=structural_symmetries(time_bound=0,search_symmetries=oss,stabilize_initial_state=false,keep_operator_symmetries=true)' --search 'kstar(blind(), k=10, max_time=300, find_unordered_plans=false, dump_plan_files=false, json_file_to_dump=/tmp/tmp1u4qo4qb.json, symmetries=sym)' --internal-plan-file sas_plan < output.sas
+[t=0s, 10976 KB] reading input...
+[t=0.00395575s, 11692 KB] done reading input!
+[t=0.0050134s, 11956 KB] Initializing blind search heuristic...
+[t=0.00609097s, 11956 KB] Building successor generator...done!
+[t=0.00663643s, 12220 KB] peak memory difference for successor generator creation: 264 KB
+[t=0.00666695s, 12220 KB] time for successor generation creation: 0s
+[t=0.00667501s, 12220 KB] Variables: 36
+[t=0.00668743s, 12220 KB] FactPairs: 244
+[t=0.00669463s, 12220 KB] Bytes per state: 16
+[t=0.00670181s, 12220 KB] Initializing symmetries (eager search)
+[t=0.00672022s, 12220 KB] Initializing symmetries
+[t=0.00673674s, 12408 KB] Using Bliss to find group generators
+[t=0.00787184s, 13440 KB] Done initializing symmetries: 0.00115162s
+[t=0.0106214s, 13440 KB] Size of the grounded symmetry graph: 1409
+[t=0.0106353s, 13440 KB] Number of search generators (affecting facts): 9
+[t=0.0106428s, 13440 KB] Number of identity generators (on facts, not on operators): 0
+[t=0.0106501s, 13440 KB] Total number of generators: 9
+[t=0.0106572s, 13440 KB] Dumping plans to disk: 1
+[t=0.0107676s, 13440 KB] Dumping plans to a single json file /tmp/tmp1u4qo4qb.json
+[t=0.0107761s, 13440 KB] Termination criteria with top_k used=1
+[t=0.0107893s, 13440 KB] Termination criteria with top_q used=0
+[t=0.0107999s, 13440 KB] initialize::top-10 search
+[t=0.0109859s, 13440 KB] Conducting best first search with reopening closed nodes, (real) bound = 2147483647
+[t=0.0109961s, 13440 KB] New best heuristic value for blind: 0
+[t=0.0110199s, 13440 KB] g=0, 1 evaluated, 0 expanded
+[t=0.0110276s, 13440 KB] f = 0, 1 evaluated, 0 expanded
+[t=0.0110353s, 13440 KB] Initial heuristic value for blind: 0
+[t=0.0110472s, 13440 KB] pruning method: none
+[t=0.0110547s, 13440 KB] f = 1, 11 evaluated, 1 expanded
+[t=0.01112s, 13440 KB] f = 2, 59 evaluated, 10 expanded
+[t=0.0117672s, 13440 KB] f = 3, 215 evaluated, 51 expanded
+[t=0.0157497s, 13440 KB] f = 4, 622 evaluated, 181 expanded
+[t=0.0237335s, 13440 KB] f = 5, 1562 evaluated, 512 expanded
+[t=0.0477011s, 14380 KB] f = 6, 3567 evaluated, 1265 expanded
+[t=0.0996458s, 17316 KB] f = 7, 7484 evaluated, 2853 expanded
+[t=0.211368s, 23156 KB] f = 8, 14504 evaluated, 5943 expanded
+[t=0.411167s, 33048 KB] f = 9, 26299 evaluated, 11552 expanded
+[t=0.762798s, 50244 KB] f = 10, 45144 evaluated, 21145 expanded
+[t=1.36292s, 77728 KB] f = 11, 73844 evaluated, 36668 expanded
+[t=2.33083s, 119224 KB] f = 12, 115813 evaluated, 60665 expanded
+[t=3.88107s, 181456 KB] f = 13, 175473 evaluated, 96476 expanded
+[t=6.09401s, 271312 KB] f = 14, 258418 evaluated, 148272 expanded
+[t=9.21057s, 393856 KB] f = 15, 371011 evaluated, 221098 expanded
+[t=13.1499s, 565088 KB] f = 16, 520300 evaluated, 320771 expanded
+[t=18.3976s, 787424 KB] f = 17, 714374 evaluated, 453644 expanded
+[t=25.5557s, 1085196 KB] f = 18, 962560 evaluated, 626744 expanded
+[t=34.7012s, 1455636 KB] f = 19, 1277039 evaluated, 848895 expanded
+[t=46.2762s, 1926692 KB] f = 20, 1674015 evaluated, 1132239 expanded
+[t=61.6811s, 2539876 KB] f = 21, 2173508 evaluated, 1492427 expanded
+Failed to allocate memory.
+Memory limit has been reached.
+Peak memory: 3145612 KB
+Remove intermediate file output.sas
+search exit code: 22
+
+Driver aborting after search
+
+--- stderr ---
