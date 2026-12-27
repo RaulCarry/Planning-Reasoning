@@ -1,4 +1,4 @@
-# Kitchen Rush: GenAI variant
+# Kitchen Nightmares: Planning Edition (GenAI variant)
 
 Variant 2 of the project: can an LLM write our problem files? We described p01-p04 in English, gave each
 description plus `domain.pddl` to Claude, ChatGPT and Gemini, and compared their files with the hand-written ones.

@@ -33,7 +33,7 @@ def T(rows,w):
     return tb
 X='<font color="#b42318"><b>no plan</b></font>'
 e=[]
-e+=[P("Can an LLM write our planning problems?",t),P("Kitchen Rush, GenAI variant. Akshata, for Christian and Simone. 22 December 2026.",sub)]
+e+=[P("Can an LLM write our planning problems?",t),P("Kitchen Nightmares: Planning Edition. GenAI variant. Akshata, for Christian and Simone. 22 December 2026.",sub)]
 e+=[P("<b>In short.</b> We described our four kitchen problems in English and asked Claude, ChatGPT and Gemini to write the PDDL problem files. With a precise description, 10 of 12 files were exact copies of ours (apart from some names). With a natural description, 10 of 12 could be solved, but none matched our kitchen. Four files had no plan. After seeing only the planner's message, the LLMs repaired all four.",q)]
 e+=[P("1. The question",h),P("When an LLM gets a planning problem wrong, is it bad at PDDL, or was our description too vague? To separate the two, we wrote every problem in two ways."),
 P("<b>Precise</b> states every fact. From p01:"),P("“There is one burner, at the stove, and it is free. There are two plates, both at the pass, and both are clean.”",q),
@@ -75,5 +75,5 @@ e+=[P("7. Limits",h),L(["Each prompt was run once per LLM. This shows what can g
 "We tested problem files only. We didn't ask an LLM to write the domain."])]
 e+=[KeepTogether([P("8. Use of AI",h),P("We used AI tools where needed.")])]
 def foot(cv,d):
-    cv.setFont("B",7.5); cv.setFillColor(colors.HexColor("#7b8794")); cv.drawString(20*mm,11*mm,"Kitchen Rush, GenAI variant"); cv.drawRightString(190*mm,11*mm,str(d.page))
+    cv.setFont("B",7.5); cv.setFillColor(colors.HexColor("#7b8794")); cv.drawString(20*mm,11*mm,"Kitchen Nightmares: Planning Edition, GenAI variant"); cv.drawRightString(190*mm,11*mm,str(d.page))
 SimpleDocTemplate(str(Path(__file__).with_name("genai_report.pdf")),pagesize=A4,leftMargin=20*mm,rightMargin=20*mm,topMargin=15*mm,bottomMargin=16*mm,title="Can an LLM write our planning problems?",author="Akshata").build(e,onFirstPage=foot,onLaterPages=foot)

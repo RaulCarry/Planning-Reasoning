@@ -1,4 +1,4 @@
-# Kitchen Rush: planner results
+# Kitchen Nightmares: Planning Edition (planner results)
 
 Fast Downward (pip package `up-fast-downward` 1.0.0), run on 19 Dec 2026 in a 4-core / 15 GB Linux container.
 Limits per run: **300 s search time, 3 GB memory**. All actions have unit cost, so plan cost = plan length.

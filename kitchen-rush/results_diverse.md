@@ -1,4 +1,4 @@
-# Kitchen Rush: diverse planning variant
+# Kitchen Nightmares: Planning Edition (diverse planning variant)
 
 Variant 1 of the project: instead of one plan, ask for **many plans** and look at how different they are.
 Planners from the course (deck 20, Diverse Planning): ForbidIterative (FI), K* and SymK, run on 20 Dec 2026

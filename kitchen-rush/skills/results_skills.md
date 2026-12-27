@@ -1,4 +1,4 @@
-# Kitchen Rush with chef personalities
+# Kitchen Nightmares: Planning Edition (chef personalities)
 
 An extra on top of the base model: each chef is good at one thing, so it matters **who** does each step.
 The base model, its problems and its results are unchanged.

@@ -1,4 +1,6 @@
-# Kitchen Rush: classical PDDL model
+# Kitchen Nightmares: Planning Edition
+
+A classical PDDL model of a restaurant kitchen during a dinner rush. The PDDL domain is called `kitchen-rush`.
 
 Group: Christian, Simone, Akshata. Variants: **Diverse Planning** and **GenAI**.
 
@@ -43,8 +45,8 @@ All PDDL files are in [`kitchen-rush/`](kitchen-rush/).
 - **Plates**: plating deletes `clean`, so a plate holds one dish; serving takes
   the plate out of the kitchen. Dirty plates must be washed (`wash-plate`) first.
 - **Unit costs.** Every action costs 1, so plan cost = plan length. Fine for
-  top-k/top-quality; `:action-costs` could be added later (e.g. moves cheaper
-  than cooking steps).
+  top-k/top-quality; the chef personalities extra below adds
+  `:action-costs`.
 - **Dropped on purpose:** an explicit `finish-cooking` / `cooked` step. It roughly
   doubled the optimal search effort (p02: 3.35M → 1.74M expansions with LM-cut
   after removing it) without adding anything to the plans.
@@ -92,14 +94,19 @@ scripts and plans: [`kitchen-rush/experiments/diverse/`](kitchen-rush/experiment
   (satisficing) still gives 5 plans of cost 96 on p04 in 0.6 s, but some of its "diversity"
   is detours (stability similarity can't tell useful from useless differences).
 
-**GenAI.** Give an LLM the domain plus a natural-language order (e.g. "table 4
-wants two risottos and a soup, burner 2 is broken, plate 3 is dirty") and ask it
-to write the problem file; then validate it (parse with the planner, check
-objects and init facts against the text, solve, check the plan). Compare
-LLM-written problems with our hand-written p01–p04: syntax errors, missing facts
-(forgetting `burner-free`, one-directional `connected`), wrong goals, and time to
-get a valid file. Optionally also ask the LLM to write the domain from the
-textual description above and compare it to ours.
+**GenAI (done, by Akshata).** Can an LLM write our problem files? p01-p04 were described in
+English in two ways: **precise** (every fact stated) and **natural** (how a head chef would say it).
+Claude, ChatGPT and Gemini each got `domain.pddl` plus one description, one run per prompt, 24 files in all.
+Full table and notes: [`kitchen-rush/results_genai.md`](kitchen-rush/results_genai.md), short report:
+[`genai_report.pdf`](kitchen-rush/experiments/genai/genai_report.pdf), prompts and LLM files:
+[`kitchen-rush/experiments/genai/`](kitchen-rush/experiments/genai/).
+- All 24 files parse and have the correct goal.
+- Precise descriptions: **10 of 12** files match ours exactly (apart from some names).
+- Natural descriptions: 10 of 12 can be solved, but **none** matches our kitchen. The LLMs fill in what
+  the text leaves out, e.g. enough clean plates that nobody has to wash any.
+- All 4 unsolvable files miss a starting fact for a dish that needs no prep, such as `(prepped pasta)`. Given
+  only the planner's message "Task is provably unsolvable", the LLMs repaired all 4 on the first try.
+- So the planner catches impossible problems, but not a valid file that describes the wrong kitchen.
 
 ## Extra: chef personalities
 
