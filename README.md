@@ -108,6 +108,24 @@ Full table and notes: [`kitchen-rush/results_genai.md`](kitchen-rush/results_gen
   only the planner's message "Task is provably unsolvable", the LLMs repaired all 4 on the first try.
 - So the planner catches impossible problems, but not a valid file that describes the wrong kitchen.
 
+## Extra: beat the planner
+
+Can an LLM write the plan itself? ChatGPT, Gemini and Claude got our domain and problem files and had to
+answer with a plan, without running code. A small checker then replays each plan and stops at the first illegal step.
+Tables and notes: [`results.md`](kitchen-rush/experiments/genai/plans/results.md), prompts, answers and checker:
+[`kitchen-rush/experiments/genai/plans/`](kitchen-rush/experiments/genai/plans/).
+
+| Problem | Our planners' best | ChatGPT | Gemini | Claude Sonnet 5.6 |
+|---|---|---|---|---|
+| p01 | 21 (optimal) | 21 | 21 | 21 |
+| p03 | 47 (optimal) | 50 | 47 | 47 |
+| p04 | 96 (not proven optimal) | **90** | illegal at step 29 of 92 | **90** |
+
+- Claude Opus 5.6 was tried on p04 only and also gave a valid plan of 90 steps.
+- A good plan and a broken one look alike until they are checked, and only optimal search can prove that a plan
+  is the shortest. We don't know if 90 is.
+- One run per prompt, so this does not rank the LLMs.
+
 ## Extra: chef personalities
 
 The same kitchen, but each chef is good at one thing: Christian is the stove master,
